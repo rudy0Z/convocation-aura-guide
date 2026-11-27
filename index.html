@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>AURA 2026 | Convocation Master Guide</title>
+  <meta name="description" content="Ultimate Convocation Photoshoot & Kanye 2005 Reel Production Studio">
+  <meta name="theme-color" content="#090a0f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg: #07080b;
+      --card-bg: #0f1118;
+      --card-inner: #151822;
+      --border: #1f2432;
+      --accent: #e5b869;
+      --accent-glow: rgba(229, 184, 105, 0.2);
+      --red: #f43f5e;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --safe-bottom: env(safe-area-inset-bottom, 16px);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      padding-bottom: calc(75px + var(--safe-bottom));
+      overflow-x: hidden;
+    }
+
+    /* HEADER */
+    header {
+      background: rgba(7, 8, 11, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #e5b869, #996515);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cinzel', serif;
+      font-weight: 900;
+      font-size: 16px;
+      color: #07080b;
+      box-shadow: 0 0 12px var(--accent-glow);
+    }
+
+    .brand-title {
+      font-family: 'Cinzel', serif;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 1.5px;
+      color: #fff;
+    }
+
+    .brand-sub {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+      color: var(--accent);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .badge-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 8px;
+      border-radius: 20px;
+      background: rgba(229, 184, 105, 0.12);
+      border: 1px solid rgba(229, 184, 105, 0.3);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      color: var(--accent);
+    }
+
+    .badge-live::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 8px #10b981;
+    }
+
+    /* MAIN CONTAINER */
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* TAB CONTENT */
+    .tab-section {
+      display: none;
+      animation: fadeIn 0.25s ease-out;
+    }
+
+    .tab-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* HERO CARD */
+    .hero-banner {
+      background: linear-gradient(135deg, rgba(229, 184, 105, 0.15), rgba(15, 17, 24, 0.9));
+      border: 1px solid rgba(229, 184, 105, 0.35);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-banner h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 19px;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .hero-banner p {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* CARDS GRID */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .pose-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .pose-card:active {
+      transform: scale(0.985);
+    }
+
+    .card-img-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4/5;
+      background: #000;
+      overflow: hidden;
+    }
+
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s;
+    }
+
+    .card-badges {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      pointer-events: none;
+    }
+
+    .badge-pill {
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .badge-rank {
+      background: var(--accent);
+      color: #07080b;
+      border: none;
+      font-weight: 800;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    }
+
+    .show-photog-btn {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(0, 0, 0, 0.85);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      border-radius: 20px;
+      padding: 6px 12px;
+      font-size: 11px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    .card-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex-grow: 1;
+    }
+
+    .card-title {
+      font-family: 'Cinzel', serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.3;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .meta-tag {
+      background: var(--card-inner);
+      border: 1px solid var(--border);
+      padding: 3px 6px;
+      border-radius: 4px;
+      font-size: 10px;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .card-spec {
+      font-size: 11px;
+      line-height: 1.45;
+      color: #cbd5e1;
+      background: var(--card-inner);
+      padding: 8px 10px;
+      border-radius: 8px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .card-spec b {
+      color: var(--accent);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    /* BOTTOM NAV BAR */
+    nav.bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(9, 10, 15, 0.94);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 4px calc(8px + var(--safe-bottom));
+      z-index: 100;
+    }
+
+    .nav-item {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      font-size: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      flex: 1;
+      transition: color 0.15s, transform 0.15s;
+    }
+
+    .nav-item svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    .nav-item.active {
+      color: var(--accent);
+    }
+
+    .nav-item.active svg {
+      stroke: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* REEL STUDIO STYLING */
+    .timeline-step {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      position: relative;
+    }
+
+    .step-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .step-tag {
+      background: var(--red);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .step-time {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--accent);
+    }
+
+    .script-bubble {
+      background: #000;
+      border: 1px solid #2d3748;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin: 8px 0;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #e2e8f0;
+      position: relative;
+    }
+
+    .script-speaker {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 3px;
+    }
+
+    /* FULLSCREEN LIGHTBOX */
+    .lightbox {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.96);
+      backdrop-filter: blur(12px);
+      z-index: 200;
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lb-header {
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(180deg, rgba(0,0,0,0.8), transparent);
+    }
+
+    .lb-title {
+      font-family: 'Cinzel', serif;
+      font-size: 13px;
+      color: #fff;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 75vw;
+    }
+
+    .lb-close {
+      background: #1f2432;
+      border: 1px solid #334155;
+      color: #fff;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    .lb-body {
+      position: relative;
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 8px;
+    }
+
+    .lb-body img {
+      max-width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+      border-radius: 8px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+    }
+
+    .lb-footer {
+      padding: 14px 16px calc(14px + var(--safe-bottom));
+      background: linear-gradient(0deg, rgba(0,0,0,0.95), transparent);
+    }
+
+    .lb-actions {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .lb-btn {
+      flex: 1;
+      padding: 10px;
+      border-radius: 8px;
+      background: #151822;
+      border: 1px solid var(--border);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .lb-btn.primary {
+      background: var(--accent);
+      color: #07080b;
+      border: none;
+    }
+
+    .lb-inst {
+      font-size: 11px;
+      color: #cbd5e1;
+      line-height: 1.4;
+      background: rgba(21, 24, 34, 0.8);
+      padding: 10px;
+      border-radius: 8px;
+      border-left: 3px solid var(--accent);
+      max-height: 18vh;
+      overflow-y: auto;
+    }
+
+    /* PURE IMMERSION PHOTOGRAPHER MODE */
+    .lightbox.pure-mode .lb-header,
+    .lightbox.pure-mode .lb-footer {
+      display: none;
+    }
+
+    .lightbox.pure-mode .lb-body img {
+      max-height: 98vh;
+    }
+
+    .exit-pure-btn {
+      display: none;
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: rgba(0,0,0,0.8);
+      border: 1px solid #fff;
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 700;
+      z-index: 250;
+    }
+
+    .lightbox.pure-mode .exit-pure-btn {
+      display: block;
+    }
+
+    /* SEARCH & FILTER CONTROLS */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+
+    .filter-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-chip {
+      background: var(--card-inner);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .filter-chip.active {
+      background: var(--accent);
+      color: #07080b;
+      border-color: var(--accent);
+    }
+
+    .search-input {
+      width: 100%;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      margin-bottom: 12px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP HEADER -->
+  <header>
+    <div class="brand">
+      <div class="brand-logo">A</div>
+      <div>
+        <div class="brand-title">AURA 2026</div>
+        <div class="brand-sub">Convocation Mobile Studio</div>
+      </div>
+    </div>
+    <div class="badge-live">CAMPUS READY</div>
+  </header>
+
+  <!-- MAIN APP SECTIONS -->
+  <main>
+    
+    <!-- 1. TOP 12 SECTION -->
+    <section id="tab-top12" class="tab-section active">
+      <div class="hero-banner">
+        <h1>🇮🇳 Top 12 Campus Feasible Poses</h1>
+        <p>Curated specifically for Indian universities, broad builds, unzipped gowns, and realistic campus spots. Tap any card for instructions or hand phone to photographer.</p>
+      </div>
+
+      <div class="cards-grid" id="top12-grid">
+        <!-- Injected via JS -->
+      </div>
+    </section>
+
+    <!-- 2. ALL RANKED SECTION (165 Slides) -->
+    <section id="tab-ranked" class="tab-section">
+      <div class="hero-banner" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(15, 17, 24, 0.9)); border-color: rgba(59, 130, 246, 0.3);">
+        <h1 style="color:#60a5fa;">🏆 Global Leaderboard (165 Slides)</h1>
+        <p>Browse all 165 references categorized by Aura Score, Tier, and Shot Type. Tap to view full high-res photo.</p>
+      </div>
+
+      <input type="text" id="ranked-search" class="search-input" placeholder="Search by title, pose, lighting, or creator...">
+
+      <div class="filter-bar">
+        <button class="filter-chip active" onclick="filterRanked('ALL', this)">All (165)</button>
+        <button class="filter-chip" onclick="filterRanked('S+', this)">Tier S+ (90+)</button>
+        <button class="filter-chip" onclick="filterRanked('S', this)">Tier S (85+)</button>
+        <button class="filter-chip" onclick="filterRanked('A', this)">Tier A (80+)</button>
+        <button class="filter-chip" onclick="filterRanked('Solo', this)">Solo</button>
+        <button class="filter-chip" onclick="filterRanked('Group', this)">Friends</button>
+      </div>
+
+      <div class="cards-grid" id="ranked-grid">
+        <!-- Injected via JS -->
+      </div>
+    </section>
+
+    <!-- 3. KANYE REEL STUDIO -->
+    <section id="tab-reel" class="tab-section">
+      <div class="hero-banner" style="background: linear-gradient(135deg, rgba(244, 63, 94, 0.15), rgba(15, 17, 24, 0.9)); border-color: rgba(244, 63, 94, 0.3);">
+        <h1 style="color:#fb7185;">🎬 The Kanye 2005 Reel Studio</h1>
+        <p>Complete 56-second 3-Act viral formula: Trojan Horse Hook, 16:9 Kanye Edit, and Empty Campus Monologue.</p>
+      </div>
+
+      <!-- ACT 1 -->
+      <div class="timeline-step">
+        <div class="step-header">
+          <span class="step-tag">ACT 1 — THE TROJAN HORSE</span>
+          <span class="step-time">0:00 – 0:07 (7s) | 9:16 Full Screen</span>
+        </div>
+        <p style="font-size:12px; color:#cbd5e1; margin-bottom:8px;">Casual street-style fit check filmed by friend or parent. Starts totally normal to disarm viewers before the aesthetic bomb drops.</p>
+        
+        <div class="script-bubble">
+          <div class="script-speaker">Interviewer (Mic to Friend 1)</div>
+          "Quick convocation fit check! What are you wearing today?"
+        </div>
+        <div class="script-bubble">
+          <div class="script-speaker">Friend 1</div>
+          "Basic men's all-black suit, 10 out of 10."
+        </div>
+        <div class="script-bubble">
+          <div class="script-speaker">Interviewer</div>
+          "And who do you think is best dressed in the entire group?"
+        </div>
+        <div class="script-bubble">
+          <div class="script-speaker">Friend 1 (Points at You)</div>
+          "Him over there. Bro looks like he owns the university."
+        </div>
+        <div class="script-bubble" style="border-left: 3px solid var(--accent);">
+          <div class="script-speaker">Interviewer (Pans to You)</div>
+          <em>Camera pans over: You are laughing with friends. The instant the lens hits you, your face drops all laughter into a cold, jawline-clenched MOG.</em><br><br>
+          <b>Interviewer:</b> "What's one fashion trend you regret following?"<br>
+          <b>You:</b> <span style="color:#fff; font-size:13px; font-weight:700;">"Life."</span>
+        </div>
+      </div>
+
+      <!-- ACT 2 -->
+      <div class="timeline-step" style="border-color: rgba(229, 184, 105, 0.4);">
+        <div class="step-header">
+          <span class="step-tag" style="background:#e5b869; color:#000;">ACT 2 — THE KANYE DROP</span>
+          <span class="step-time">0:07 – 0:34 (27s) | 16:9 Letterbox Flip</span>
+        </div>
+        <p style="font-size:12px; color:#cbd5e1; margin-bottom:8px;">Instant 2.35:1 black letterbox bars snap shut. Visual grade shifts to warm Kodak 35mm film grain. Kanye's 2005 Grammy voice begins over electric guitar.</p>
+
+        <div class="script-bubble">
+          <div class="script-speaker">Audio / Speech (Kanye West, 2005)</div>
+          "Everybody want to know what I would do if I didn't win... I guess we'll never know."
+        </div>
+        <div class="script-bubble">
+          <div class="script-speaker">Key Visual Beats</div>
+          • <b>0:16</b> — High-speed 1.5s champagne cork burst on <em>"pop champagne"</em>.<br>
+          • <b>0:20</b> — Kanye voice: <em>"...because I'm at the Grammys, baby!"</em><br>
+          • <b>On-Screen Subtitle Flip:</b> <code>BECAUSE I'M AT THE</code> <del><code>GRAMMYS</code></del> <b><code>GRADUATION, BABY!</code></b><br>
+          • <b>0:22</b> — You lift cap into the <b>Faceless Diamond Mask ('HISTORICAL')</b>.<br>
+          • <b>0:23</b> — Beat drops at 100% volume (*Ghost Town* choir) over rapid stage walk, Michael Bay cap toss, and friends dogpiling.
+        </div>
+      </div>
+
+      <!-- ACT 3 -->
+      <div class="timeline-step" style="border-color: #38bdf8;">
+        <div class="step-header">
+          <span class="step-tag" style="background:#0284c7; color:#fff;">ACT 3 — EMPTY CAMPUS MONOLOGUE</span>
+          <span class="step-time">0:34 – 0:56 (22s) | Back to 9:16 Meta Glasses</span>
+        </div>
+        <p style="font-size:12px; color:#cbd5e1; margin-bottom:8px;">*Ghost Town* beat drops to 12% soft guitar fade. Ratio opens back to 9:16 ultra-wide POV. Hard cut from celebration into dead quiet campus spots.</p>
+
+        <div class="script-bubble">
+          <div class="script-speaker">Spot 1 — Empty Classroom or Quiet Stairwell</div>
+          "When I walked in here three years ago, I thought I’d have everything figured out by now."
+        </div>
+        <div class="script-bubble">
+          <div class="script-speaker">Spot 2 — Sitting on Empty Steps or Concrete Ledge</div>
+          "Honestly, the past couple of months humbled me in ways I didn’t ask for. Made me realize nothing is promised—and nothing really goes the way you write it on paper."
+        </div>
+        <div class="script-bubble">
+          <div class="script-speaker">Spot 3 — Sunlit Empty Corridor or Quiet Bench</div>
+          "People grow up, paths split, and you learn to appreciate the ones who actually stuck around. I know this isn’t the final win yet—there’s still a long way to go—but you don’t get these three years back."
+        </div>
+        <div class="script-bubble" style="border-left: 3px solid #38bdf8;">
+          <div class="script-speaker">Spot 4 — Meta Glasses POV / Walking Out with Slight Smirk</div>
+          "Anyway, I haven’t posted in a long time. If you like this one, great. If you don’t, that’s okay—I’ll come up with something better next time."
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CHECKLIST SECTION -->
+    <section id="tab-check" class="tab-section">
+      <div class="hero-banner">
+        <h1>📋 Convocation Day Survival Cheat Sheet</h1>
+        <p>Everything you need on campus tomorrow so nothing goes wrong.</p>
+      </div>
+
+      <div class="timeline-step">
+        <h3 style="font-size:13px; color:var(--accent); margin-bottom:8px;">👔 WARDROBE & FIT RULES</h3>
+        <p style="font-size:12px; color:#cbd5e1; line-height:1.6;">
+          • <b>Never zip the gown:</b> Wear it completely open draped over suit shoulders like a tailored cape.<br>
+          • <b>Collar:</b> Unbutton the top button of your dress shirt; let the chain breathe.<br>
+          • <b>Black Acetate Sunglasses:</b> Essential for harsh midday outdoor shots to prevent squinting.<br>
+          • <b>Safety Pins / Bobby Pins:</b> Pack 4 black bobby pins to lock mortarboard cap firmly to hair.
+        </p>
+      </div>
+
+      <div class="timeline-step">
+        <h3 style="font-size:13px; color:#38bdf8; margin-bottom:8px;">📱 CAMERA & PHOTOGRAPHER SETTINGS</h3>
+        <p style="font-size:12px; color:#cbd5e1; line-height:1.6;">
+          • <b>Low Angle is King:</b> Tell your photographer to shoot from knee height or waist height, never forehead height.<br>
+          • <b>Cinematic Mode (f/1.8):</b> Blur out all institutional banners and university logos so you are the sole focal point.<br>
+          • <b>Clean Lens:</b> Wipe camera glass with microfiber before every session.<br>
+          • <b>Direct Flash at Night:</b> Turn on forced flash for all evening corridor & library shots for the 35mm disposable look.
+        </p>
+      </div>
+
+      <div class="timeline-step">
+        <h3 style="font-size:13px; color:#10b981; margin-bottom:8px;">⚡ INSTAGRAM CAPTION OPTIONS</h3>
+        <p style="font-size:12px; color:#cbd5e1; line-height:1.6;">
+          • <b>Option 1:</b> <code>They wanted to see what I’d do if I didn’t win. Guess we’ll never know.</code><br>
+          • <b>Option 2:</b> <code>The degree is certified. Your opinion isn’t.</code><br>
+          • <b>Option 3:</b> <code>Different path. Same trophy.</code>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox">
+    <button class="exit-pure-btn" onclick="togglePureMode()">✕ Exit Fullscreen</button>
+    
+    <div class="lb-header">
+      <div id="lb-title" class="lb-title">Pose Reference</div>
+      <button class="lb-close" onclick="closeLightbox()">✕</button>
+    </div>
+
+    <div class="lb-body" id="lb-body" onclick="togglePureMode()">
+      <img id="lb-img" src="" alt="Reference Full Preview">
+    </div>
+
+    <div class="lb-footer">
+      <div class="lb-actions">
+        <button class="lb-btn" onclick="prevSlide()">◀ Prev</button>
+        <button class="lb-btn primary" onclick="togglePureMode()">📸 Hand to Photographer</button>
+        <button class="lb-btn" onclick="nextSlide()">Next ▶</button>
+      </div>
+      <div id="lb-inst" class="lb-inst">Instructions...</div>
+    </div>
+  </div>
+
+  <!-- FIXED BOTTOM NAV -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" onclick="switchTab('tab-top12', this)">
+      <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      Top 12
+    </button>
+    <button class="nav-item" onclick="switchTab('tab-ranked', this)">
+      <svg viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H7v3h10v-3h-2c-.55 0-1-.45-1-1v-2.34c0-1.87 1.54-3.41 3.41-3.41H18V4H6v7.25c0 1.87 1.54 3.41 3.41 3.41H10z"/></svg>
+      Ranked
+    </button>
+    <button class="nav-item" onclick="switchTab('tab-reel', this)" style="color:var(--red);">
+      <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+      Reel Studio
+    </button>
+    <button class="nav-item" onclick="switchTab('tab-check', this)">
+      <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      Checklist
+    </button>
+  </nav>
+
+  <!-- EMBEDDED DATA & SCRIPT -->
+  <script>
+    const TOP_12_DATA = [{"indian_rank": 1, "original_rank": 13, "post_id": "DclhWPEH3pV", "slide_num": 1, "badge": "\ud83d\udc51 DEFINITIVE COVER PHOTO", "title": "The Faceless Cap Mask ('HISTORICAL')", "creator": "@egeberkina", "img_src": "refs/egeberkina/DclhWPEH3pV/slide_1.jpg", "campus_location": "Any flat campus wall: Main Admin Block granite facade, Library concrete wall, Auditorium backstage dark door.", "physique_strategy": "100% Body-Type Proof. Zero face visibility. Broad shoulders create a massive, immovable pillar effect underneath the 45\u00b0 diamond cap mask.", "camera_lighting": "35mm or 50mm lens at eye level. Hard direct on-camera flash or phone flash 6 inches from lens. Darkens background and cuts sharp shadow profile.", "action_steps": "1. Put on dark charcoal suit and open gown. 2. Hold cap at a 45\u00b0 diamond angle directly over your face. 3. Fire on-camera direct flash. 4. In Lightroom, bump contrast +35, crush blacks -20. 5. Overlay bold text 'HISTORICAL' in white across chest."}, {"indian_rank": 2, "original_rank": 1, "post_id": "DYwrvKnCXTj", "slide_num": 1, "badge": "\ud83d\udd25 VIRAL ACTION FLEX", "title": "The Michael Bay Campus Explosion Cap Toss", "creator": "Visual Effects Master", "img_src": "refs/convocation_vibe/DYwrvKnCXTj/slide_1.jpg", "campus_location": "Main university sports ground, central lawn, or empty convocation parking lot.", "physique_strategy": "Low-angle upward camera tilt (20\u00b0-30\u00b0) elongates torso and creates heroic vertical presence. Eye travels upward with the cap.", "camera_lighting": "24mm wide angle. Camera held at knee level. Shutter 1/1000s or faster to freeze cap in mid-flight. Golden hour backlighting.", "action_steps": "1. Walk onto open ground away from buildings. 2. Toss cap high with conviction while walking forward. 3. Continuous burst mode (10 fps). 4. In edit, drop in orange/teal cinematic warmth or subtle flame overlay."}, {"indian_rank": 3, "original_rank": 16, "post_id": "DeCX8eZmWhh", "slide_num": 16, "badge": "\ud83c\udf00 GEOMETRIC VERTIGO", "title": "Infinite Stairwell Void (Top-Down Descent)", "creator": "Motion / Shutter Master", "img_src": "refs/convocation_vibe/DeCX8eZmWhh/slide_16.jpg", "campus_location": "Central staircase well inside Engineering, Management, or Main Academic Block (shoot down from 3rd or 4th floor to ground).", "physique_strategy": "Pure architectural illusion. Shot 3 stories directly above, human body contours flatten into a graphic focal point on the ground tiles.", "camera_lighting": "Photographer leans over 3rd-floor railing with neck strap securely wrapped. 24mm wide lens pointed straight down (90\u00b0 vertical angle).", "action_steps": "1. Go early morning before classes fill the stairs. 2. Lie flat on back or sit cross-legged in the dead center of the stairwell ground floor. 3. Spread gown around you. 4. Overhead shot captures concentric geometric railing rings."}, {"indian_rank": 4, "original_rank": 21, "post_id": "DYUC-_8ic5c", "slide_num": 1, "badge": "\u23f3 UNTOUCHABLE FOCUS", "title": "The Still Center in the Blurring Crowd", "creator": "Convocation Master", "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_1.jpg", "campus_location": "1st-floor balcony or corridor looking down into the convocation registration area, auditorium lobby, or food court.", "physique_strategy": "Monolithic stillness. Standing frozen with broad shoulders back while dozens of people rush past creates an aura of unshakeable executive stability.", "camera_lighting": "Camera resting on balcony banister or tripod. Small aperture (f/16) or phone Long Exposure / Live Photo mode. Shutter speed 1/2s to 1s.", "action_steps": "1. Stand in middle of busy corridor during peak crowd movement. 2. Lock your posture like a stone statue for 4 seconds. 3. People blur into ghost trails around you while you stay pin-sharp."}, {"indian_rank": 5, "original_rank": 40, "post_id": "DYnM13qnE-q", "slide_num": 12, "badge": "\ud83d\udd76\ufe0f SUNGLASSES COLD GLANCE", "title": "The Razor-Sharp Sunglasses Stroll", "creator": "@egeberkina", "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_12.jpg", "campus_location": "Direct sunlit open pathway: between hostel blocks, along the main campus boulevard, or approaching the auditorium.", "physique_strategy": "Classic Italian tailored dominance. Sunglasses hide micro-expressions, preventing awkward squinting in bright Indian sun. Open gown flows backwards with forward stride.", "camera_lighting": "50mm or 85mm portrait lens. Low angle waist-height. Natural harsh midday sun\u2014dark sunglasses absorb the glare and look effortlessly high-fashion.", "action_steps": "1. Put on black acetate sunglasses. 2. Drape gown open over dark suit jacket. 3. Hold folder in one hand, walk towards camera with slow, intentional steps. 4. Never smile\u2014hold cold, calm expression."}, {"indian_rank": 6, "original_rank": 10, "post_id": "DeCX8eZmWhh", "slide_num": 10, "badge": "\ud83e\udd1d THE INNER CIRCLE", "title": "The 3-Man Executive Walking V-Formation", "creator": "Motion Master", "img_src": "refs/convocation_vibe/DeCX8eZmWhh/slide_10.jpg", "campus_location": "Wide open campus boulevard, tree-lined library approach road, or main academic plaza.", "physique_strategy": "Peer-anchored authority. You walk in the center, flanked by your two closest friends half a step behind. Broadest frame naturally commands the apex of the V-shape.", "camera_lighting": "35mm lens. Camera operator walking backwards 10 feet ahead at chest height. Natural late afternoon soft light.", "action_steps": "1. Form 3-man wedge with you at center. 2. Synchronize forward stride. 3. Look slightly off-camera as if discussing a multi-million dollar acquisition. 4. Burst mode capture."}, {"indian_rank": 7, "original_rank": 18, "post_id": "DclhWPEH3pV", "slide_num": 6, "badge": "\ud83d\udcda REBEL IN THE AISLE", "title": "Slumped in the Quiet Library Aisle with Cap Mask", "creator": "@egeberkina", "img_src": "refs/egeberkina/DclhWPEH3pV/slide_6.jpg", "campus_location": "Deep inside university central library: lowest or highest floor book stacks (e.g., Law, History, or Old Periodicals aisle).", "physique_strategy": "Sitting slumped against bookshelves neutralizes body proportions completely. Highly relaxed, rebellious 'finished it in my sleep' posture.", "camera_lighting": "28mm wide angle from floor level. Direct on-camera flash. Disposable 35mm film aesthetic (slightly muted greens, warm sepia, film grain).", "action_steps": "1. Head to a quiet library book aisle. 2. Slide down to sit flat on the floor, leaning back on the books. 3. Place convocation cap at a 45\u00b0 diamond tilt covering eyes/face. 4. Fire harsh direct flash."}, {"indian_rank": 8, "original_rank": 2, "post_id": "DdO6eXyDlEJ", "slide_num": 1, "badge": "\ud83c\udfdb\ufe0f THE TITAN SILHOUETTE", "title": "The Glass Atrium Titan from Behind", "creator": "@egeberkina", "img_src": "refs/egeberkina/DdO6eXyDlEJ/slide_1.jpg", "campus_location": "Large glass lobby of Auditorium, Management Block atrium, or modern library glass facade looking outside.", "physique_strategy": "Designed explicitly for heavy/broad frames. Thin frames look empty against huge windows; broad shoulders with an open gown draped like a royal cape look like an absolute titan.", "camera_lighting": "50mm or 85mm shot from 15 feet behind. Expose exclusively for the bright outdoor window view so you become a razor-sharp black silhouette.", "action_steps": "1. Stand 3 feet from large campus glass window. 2. Drape gown over shoulders (unzipped). 3. Stand upright with chin held high, looking out over campus. 4. Expose for bright sky outside."}, {"indian_rank": 9, "original_rank": 23, "post_id": "DYnM13qnE-q", "slide_num": 5, "badge": "\ud83e\udd87 DARK KNIGHT LEDGE", "title": "The Balcony Overhang Stance at Dusk", "creator": "@egeberkina", "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_5.jpg", "campus_location": "Any concrete balcony or academic building external terrace railing at sunset.", "physique_strategy": "Profile/three-quarter stance with hands resting casually in suit pockets. Solid, grounded posture communicating permanence and calm composure.", "camera_lighting": "Low angle from below. Dusk/sunset sky behind. Subtle low-power fill flash or ambient campus lighting.", "action_steps": "1. Stand at balcony edge at 6:00 PM. 2. Keep gown open, hands deep in front pockets of trousers. 3. Turn head 45\u00b0 looking into distance. 4. Color grade sky to deep purple/amber."}, {"indian_rank": 10, "original_rank": 5, "post_id": "Dd7MxBWjrrG", "slide_num": 1, "badge": "\ud83e\ude9e DUAL IDENTITY MIRROR", "title": "Dual Identity Window Reflection", "creator": "@egeberkina", "img_src": "refs/egeberkina/Dd7MxBWjrrG/slide_1.jpg", "campus_location": "Tinted glass doors of the Auditorium, Dean's Office, or Computer Center.", "physique_strategy": "Solves the 'I am not Superman' problem with high-status realism: graduating student on the outside, seeing corporate CEO alter-ego in reflection.", "camera_lighting": "50mm f/1.8 lens focused on the glass surface. Subject stands 1 foot away at a 45-degree angle. Dark interior allows reflection to act as mirror.", "action_steps": "1. Shoot photo in cap and gown looking into dark tinted glass. 2. Shoot second photo wearing bespoke suit or freshman hoodie with same head angle. 3. Blend in post."}, {"indian_rank": 11, "original_rank": 7, "post_id": "DYUC-_8ic5c", "slide_num": 5, "badge": "\ud83d\udcbc THE GODFATHER BENCH", "title": "The Executive Seated Bench Lean", "creator": "Convocation Master", "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_5.jpg", "campus_location": "Any stone, concrete, or wooden bench in university garden or courtyard.", "physique_strategy": "Commanding seated power stance. Leaning back with one arm along backrest, legs relaxed, open gown draped over bench. Pure Don Corleone / CEO presence.", "camera_lighting": "35mm at knee height, angled slightly upward. Late afternoon golden sunlight filtering through trees.", "action_steps": "1. Sit back on bench comfortably. 2. Unbutton suit jacket when sitting, keep gown draped wide. 3. Look slightly away from lens with unbothered, stoic gaze."}, {"indian_rank": 12, "original_rank": 8, "post_id": "DbNqx7-AMQc", "slide_num": 2, "badge": "\ud83c\udfc6 THE MONOLITH STAGE", "title": "The Low-Angle Degree Handshake Monolith", "creator": "Stage Specialist", "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_2.jpg", "campus_location": "Main Convocation Stage / Auditorium Floor.", "physique_strategy": "Shooting upwards from the floor seats makes you tower over the stage officials. Broad build creates an executive silhouette.", "camera_lighting": "Cinematic Mode f/1.8 to blur out institutional logos on stage backdrop. Expose for skin tones under stage spotlights.", "action_steps": "1. Have your friend stand 4 rows back in auditorium center aisle. 2. When you receive degree folder, hold handshake for 2 seconds. 3. Keep chin parallel to ground."}];
+    const ALL_SLIDES = [{"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 1, "total_slides": 16, "title": "The Michael Bay Explosion Toss (Cover)", "shot_type": "Unhinged Hollywood VFX Action", "score": 100, "tier": "S-Tier", "pose": "Classic graduation cap toss from behind on field, but an apocalyptic CGI explosion levels the campus behind you.", "lighting": "Daylight on subject matched with catastrophic orange fireballs and volcanic smoke clouds in background.", "replicate": "Take normal cap toss on athletic field. In Photoshop/Midjourney, composite massive Michael Bay explosion.", "target": true, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_1.jpg", "rank": 1}, {"post_id": "DdO6eXyDlEJ", "creator": "@egeberkina (The Rock)", "post_title": "The Rock: Mythological Scale & Titans", "group": "ege", "slide_num": 1, "total_slides": 10, "title": "The Aquarium Titan (Target Requested)", "shot_type": "Mythological Alter-Ego Composite", "score": 100, "tier": "S-Tier", "pose": "Back facing camera, feet planted shoulder-width. Suited man looking into colossal aquarium at his glowing titan avatar.", "lighting": "Dark foreground with rim light on suit shoulders. Background illuminated by single beam into sparkling cobalt water.", "replicate": "Shoot suited back against plain wall. Composite inside Midjourney deep-blue aquarium with glowing graduate avatar.", "target": true, "img_src": "refs/egeberkina_poses/DdO6eXyDlEJ/slide_1.jpg", "rank": 2}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 6, "total_slides": 15, "title": "Skyline Bokeh Over-The-Shoulder (Target Requested)", "shot_type": "Cinematic 35mm Master Portrait", "score": 99, "tier": "S-Tier", "pose": "Back-three-quarter profile looking out over city horizon. Cap worn level, neck and jawline catching rim light.", "lighting": "85mm f/1.4 wide open. Giant glittering bokeh orbs across the entire frame. Ilford HP5 400 film grain.", "replicate": "The single highest-aura portrait you can take. Stand on rooftop at 9 PM with 85mm lens focused on your cheek.", "target": true, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_6.jpg", "rank": 3}, {"post_id": "DYiqAgFGuPX", "creator": "@imanisnaps", "post_title": "CSUSM 0.5x Ultra-Wide Flash & Star Filter", "group": "effects", "slide_num": 4, "total_slides": 6, "title": "CSUSM Atrium 0.5x Flash (Target Requested)", "shot_type": "Architectural Starburst Masterpiece", "score": 99, "tier": "S-Tier", "pose": "Low-angle looking straight up inside concentric concrete cylinder. Blue stole falls directly into camera lens. Lifting sunglasses.", "lighting": "0.5x ultra-wide, on-camera flash overpowering sky, 4-point star filter causing buttons and rings to explode with light.", "replicate": "Find circular or rectangular atrium on campus. Put phone on ground, lean over it, flash ON.", "target": true, "img_src": "refs/effect_styles/DYiqAgFGuPX/slide_4.jpg", "rank": 4}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 1, "total_slides": 12, "title": "Superman Window Reflection (Target Requested)", "shot_type": "Alter-Ego Hero Composite", "score": 99, "tier": "S-Tier", "pose": "Henry Cavill in tux looking back over shoulder; in skyscraper glass window reflection hovers glowing Superman.", "lighting": "Direct flash on jawline; glittering night cityscape bokeh; glowing red and blue reflection in glass pane.", "replicate": "Stand looking back at window in suit. In reflection, composite yourself wearing glowing graduation cape/hood.", "target": true, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_1.jpg", "rank": 5}, {"post_id": "user_reference", "creator": "@murug6n & @oluwouo", "post_title": "Underground DM Classics: Library Slouch & 'GRADUFCKUATED'", "group": "dm", "slide_num": 1, "total_slides": 1, "title": "Library Bookshelf Slouch & Diamond Cap Mask", "shot_type": "Raw Disposable Flash Underground", "score": 99, "tier": "S-Tier", "pose": "Top: Slouched on green carpet floor of dark library aisle, legs splayed, cap tilted at diamond angle covering face. Bottom: Steps with rose bouquet, degree, unlit cigarette, sunglasses.", "lighting": "Direct disposable camera flash. Hard harsh shadows, zero pretentiousness. Text overlay: 'GRADUFCKUATED'.", "replicate": "Go to university library book stacks. Slouch on the floor, tilt cap over your nose, take a single flash shot.", "target": true, "img_src": "refs/./user_reference.jpg", "rank": 6}, {"post_id": "DYUC-_8ic5c", "creator": "@rio_haidarr", "post_title": "Gotham Noir Bench Strider & Collage Set", "group": "convocation", "slide_num": 5, "total_slides": 10, "title": "The Bench Strider (Target Requested)", "shot_type": "Dynamic Hero Action / Chiaroscuro", "score": 98, "tier": "S-Tier", "pose": "Mid-stride leap across wooden courtyard bench. One leg high in motion, gown worn as cape billowing behind.", "lighting": "Dutch low-angle tilt. Single hard off-camera strobe from left casting razor-sharp shadow on wooden slats.", "replicate": "Step off a bench or low wall in suit + unzipped gown. Take 15 burst shots at 1/500s with flash.", "target": true, "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_5.jpg", "rank": 7}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 4, "total_slides": 13, "title": "European Street Runway Walk (Target Requested)", "shot_type": "High Fashion Streetwear Editorial", "score": 98, "tier": "S-Tier", "pose": "Mid-stride walk down cobblestone Victorian street corner. Wide-leg trousers, studded loafers, holding bouquet casually.", "lighting": "85mm f/1.4 creamy bokeh. Overcast diffused daylight. Red brick Victorian street corner background.", "replicate": "Walk toward camera on a charming street near campus with flowers tucked under arm. Take 20 walking frames.", "target": true, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_4.jpg", "rank": 8}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 1, "total_slides": 16, "title": "Auditorium Steps Mid-Air Leap (Cover)", "shot_type": "Peak Action Shutter Drag", "score": 98, "tier": "S-Tier", "pose": "Mid-air leap down concrete illuminated auditorium steps at dusk. Legs spread in flight, diploma folder clutched.", "lighting": "Shutter 1/4s, rear-curtain flash. Torso glows with blinding golden energy trail while flash freezes legs crisply.", "replicate": "Jump off bottom 2-3 stairs at dusk. Photographer tracks you on 1/4s with rear-curtain flash.", "target": true, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_1.jpg", "rank": 9}, {"post_id": "DdO6eXyDlEJ", "creator": "@egeberkina (The Rock)", "post_title": "The Rock: Mythological Scale & Titans", "group": "ege", "slide_num": 4, "total_slides": 10, "title": "The Sisyphus Monolith Boulder Stride", "shot_type": "Mythological Triumph Monolith", "score": 98, "tier": "S-Tier", "pose": "Man in black suit carrying a colossal monolithic brown boulder on his back across desert dunes.", "lighting": "Hard directional desert sun casting long shadow. Huge contrast between tiny man and gigantic rock.", "replicate": "The ultimate visual metaphor: you carried the weight of the entire degree and conquered it.", "target": false, "img_src": "refs/egeberkina_poses/DdO6eXyDlEJ/slide_4.jpg", "rank": 10}, {"post_id": "Dd1cGtOjio5", "creator": "@egeberkina (Kendrick)", "post_title": "Kendrick Lamar: Conceptual Shadows & Crowns", "group": "ege", "slide_num": 1, "total_slides": 10, "title": "Shadow Crown of Crows (Target Requested)", "shot_type": "Symbolic Shadow Artwork", "score": 98, "tier": "S-Tier", "pose": "Side profile looking down against cinderblock wall; low sun casts massive shadow crowned by flying crows.", "lighting": "Harsh low sunlight casting sharp shadow; analog magenta light-leak strip across top frame.", "replicate": "Stand against campus concrete wall at 4:30 PM. Cast shadow. In Photoshop, brush flock of crows on shadow head.", "target": true, "img_src": "refs/egeberkina_poses/Dd1cGtOjio5/slide_1.jpg", "rank": 11}, {"post_id": "Ddwf-5kDv2y", "creator": "@keskin_bk (The Batman)", "post_title": "Robert Pattinson: The Batman Gotham Noir", "group": "ege", "slide_num": 1, "total_slides": 10, "title": "Cathedral Archway Bat Clouds (Target Requested)", "shot_type": "Gothic Architectural Hero", "score": 98, "tier": "S-Tier", "pose": "Front stare into camera with messy wind-blown fringe hair, black tie, suit, framed by gothic arch with Bat clouds.", "lighting": "Direct camera flash with 1/15s shutter streak on railings. Twilight blue sky framed by stone arch.", "replicate": "Stand inside library or campus archway at dusk with direct flash. Composite bat cloud shape in sky.", "target": true, "img_src": "refs/egeberkina_poses/Ddwf-5kDv2y/slide_1.jpg", "rank": 12}, {"post_id": "DclhWPEH3pV", "creator": "@aizu.grad", "post_title": "The Brutalist Monolith (HISTORICAL)", "group": "convocation", "slide_num": 1, "total_slides": 9, "title": "The Faceless Cap Mask (Cover)", "shot_type": "Avant-Garde Conceptual Portrait", "score": 97, "tier": "S-Tier", "pose": "Stand flat against granite wall. Hold mortarboard cap vertically covering face completely. Tassel hangs down chest.", "lighting": "Hard spotlight casting sharp pentagon cap shadow. Monochrome with red tracked serif 'H I S T O R I C A L'.", "replicate": "Hold your cap directly in front of your nose/eyes. Stand 2 feet from a textured stone wall with flash.", "target": true, "img_src": "refs/convocation_vibe/DclhWPEH3pV/slide_1.jpg", "rank": 13}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 1, "total_slides": 15, "title": "High Bridge Ledge Outstretched Arms", "shot_type": "Epic High-Elevation Wide", "score": 97, "tier": "S-Tier", "pose": "Standing on top bridge highway pier, arms spread wide embracing the sparkling city night grid below.", "lighting": "Long exposure capturing headlights streaking below, dark moody film monochrome.", "replicate": "High pedestrian walkway or rooftop terrace overlooking traffic lights at night.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_1.jpg", "rank": 14}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 15, "total_slides": 15, "title": "Arms Outstretched Triumphant Drop", "shot_type": "Climactic Carousel Finale", "score": 97, "tier": "S-Tier", "pose": "High angle looking straight down into graduate's smiling face with arms thrown open wide to the stars.", "lighting": "Glittering golden bokeh field surrounding the graduate like starlight.", "replicate": "End your carousel with this pure triumphant shot looking up from high angle.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_15.jpg", "rank": 15}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 16, "total_slides": 16, "title": "Infinite Stairwell Void (Vertigo)", "shot_type": "Architectural Geometry Masterpiece", "score": 97, "tier": "S-Tier", "pose": "High-angle looking straight down through massive 4-story geometric staircase with tiny suited figure on landing.", "lighting": "Eerie teal-green fluorescent lighting echoing across concrete flights.", "replicate": "Climb to the top floor of a campus building stairwell and shoot straight down at someone standing below.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_16.jpg", "rank": 16}, {"post_id": "DdO6eXyDlEJ", "creator": "@egeberkina (The Rock)", "post_title": "The Rock: Mythological Scale & Titans", "group": "ege", "slide_num": 10, "total_slides": 10, "title": "Cosmic Solar Eclipse Corona Summit", "shot_type": "Astronomical Epoch Scale", "score": 97, "tier": "S-Tier", "pose": "Tiny figure standing on mountain cliff beneath a colossal dark solar eclipse with glowing red coronal ring.", "lighting": "Deep dark sky with burning red celestial halo.", "replicate": "Place yourself on a cliff under a solar eclipse: a new era begins.", "target": false, "img_src": "refs/egeberkina_poses/DdO6eXyDlEJ/slide_10.jpg", "rank": 17}, {"post_id": "DdCLakEjrjF", "creator": "@egeberkina (Timoth\u00e9e)", "post_title": "Timoth\u00e9e: Tarmac Executive & Editorial Romance", "group": "ege", "slide_num": 1, "total_slides": 10, "title": "Tarmac Private Jet Blue Hour (Target Requested)", "shot_type": "Executive Quiet Luxury Profile", "score": 97, "tier": "S-Tier", "pose": "Three-quarter back profile in structured black overcoat against twilight sky with private jet silhouette.", "lighting": "Blue hour twilight sky, direct on-camera flash, wet tarmac reflections with blurred runway lights.", "replicate": "Structured dark coat, direct flash at 7:30 PM. (Broad builds look especially powerful and executive here).", "target": true, "img_src": "refs/egeberkina_poses/DdCLakEjrjF/slide_1.jpg", "rank": 18}, {"post_id": "Dd1cGtOjio5", "creator": "@egeberkina (Kendrick)", "post_title": "Kendrick Lamar: Conceptual Shadows & Crowns", "group": "ege", "slide_num": 7, "total_slides": 10, "title": "Car Roof Curved TV Wall Arena", "shot_type": "Good Kid M.A.A.D City Monument", "score": 97, "tier": "S-Tier", "pose": "Standing on roof of black lowrider pointing finger up before a giant amphitheater wall of TV screens.", "lighting": "Glow of 100 TV screens reflecting on wet tarmac and car roof.", "replicate": "Stand atop car roof at night with amphitheater background.", "target": false, "img_src": "refs/egeberkina_poses/Dd1cGtOjio5/slide_7.jpg", "rank": 19}, {"post_id": "Ddwf-5kDv2y", "creator": "@keskin_bk (The Batman)", "post_title": "Robert Pattinson: The Batman Gotham Noir", "group": "ege", "slide_num": 10, "total_slides": 10, "title": "Batmobile Headlights Spotlight Wings", "shot_type": "Automotive Apex Power Pose", "score": 97, "tier": "S-Tier", "pose": "Standing on wet tarmac before blazing red taillights with twin blue spotlights forming giant wings in the fog.", "lighting": "Car headlights and taillights cutting through thick atmospheric stage fog.", "replicate": "Park car on campus road at night with high beams cutting through fog.", "target": false, "img_src": "refs/egeberkina_poses/Ddwf-5kDv2y/slide_10.jpg", "rank": 20}, {"post_id": "DYUC-_8ic5c", "creator": "@rio_haidarr", "post_title": "Gotham Noir Bench Strider & Collage Set", "group": "convocation", "slide_num": 1, "total_slides": 10, "title": "High-Angle Still Subject in Blurring Crowd", "shot_type": "Environmental Motion Long Exposure", "score": 96, "tier": "S-Tier", "pose": "Stand dead-center looking directly up into a high-angle overhead camera. Arms straight down, rigid stillness.", "lighting": "Long exposure (1/2s to 1s) in crowded campus plaza. Blurs moving pedestrians into ghost trails while you stay crystal clear.", "replicate": "Have photographer shoot down from 2nd floor balcony or bridge while crowd walks past after the ceremony.", "target": false, "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_1.jpg", "rank": 21}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 6, "total_slides": 13, "title": "Infinite Colonnade Wing Billow", "shot_type": "Dynamic Back-View Motion", "score": 96, "tier": "S-Tier", "pose": "Walking away down center of infinite arched hallway, gown held out on both sides like soaring wings.", "lighting": "Looking down long tunnel of repeating arches toward bright sunlight at the far end.", "replicate": "Hold the edges of your gown in your hands, spread your arms wide as you walk away down a columned hallway.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_6.jpg", "rank": 22}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 5, "total_slides": 15, "title": "The Dark Knight Overhang Stance", "shot_type": "Gotham Vigilante Silhouette", "score": 96, "tier": "S-Tier", "pose": "Standing right on the edge of the stone structure looking straight down into the abyss like Batman.", "lighting": "High-contrast monochrome, gown billowing off shoulders.", "replicate": "Shoot low looking up at subject standing on high balcony or ledge.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_5.jpg", "rank": 23}, {"post_id": "DeJ3zN8Eu8M", "creator": "@sattgramm", "post_title": "Minimalist Graphic Design & Typography Set", "group": "effects", "slide_num": 6, "total_slides": 7, "title": "Infinite Ochre Gradient Tiny Silhouette", "shot_type": "Monumental Desert Scale", "score": 96, "tier": "S-Tier", "pose": "Vast empty desert orange/ochre gradient plane with tiny lone silhouette of graduate casting long shadow.", "lighting": "Warm glowing ambient color field with harsh low-angle sun shadow.", "replicate": "Isolate your silhouette on a massive empty colored gradient in Photoshop.", "target": false, "img_src": "refs/effect_styles/DeJ3zN8Eu8M/slide_6.jpg", "rank": 24}, {"post_id": "DdO6eXyDlEJ", "creator": "@egeberkina (The Rock)", "post_title": "The Rock: Mythological Scale & Titans", "group": "ege", "slide_num": 7, "total_slides": 10, "title": "Amphitheater Arena Supernova Silhouette", "shot_type": "Stadium Apex Victory", "score": 96, "tier": "S-Tier", "pose": "Black silhouette standing in center of stadium arena with arms spread wide as crowd explodes in starlight.", "lighting": "Thousands of glittering flashbulbs illuminating the dark stadium.", "replicate": "Silhouette in auditorium or sports field embracing the arena.", "target": false, "img_src": "refs/egeberkina_poses/DdO6eXyDlEJ/slide_7.jpg", "rank": 25}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 4, "total_slides": 12, "title": "Red Cape Angel Wing Solar Burst", "shot_type": "Celestial Silhouette", "score": 96, "tier": "S-Tier", "pose": "Silhouette of floating figure with crimson cape spread wide like massive bat/angel wings against blinding white burst.", "lighting": "Pure high-contrast backlight explosion.", "replicate": "Hold graduation gown spread wide directly in front of setting sun.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_4.jpg", "rank": 26}, {"post_id": "Dd1cGtOjio5", "creator": "@egeberkina (Kendrick)", "post_title": "Kendrick Lamar: Conceptual Shadows & Crowns", "group": "ege", "slide_num": 4, "total_slides": 10, "title": "Floating Chair Above Los Angeles Night Grid", "shot_type": "Cosmic City Grid Float", "score": 96, "tier": "S-Tier", "pose": "Sitting on a lone chair suspended in the air above an endless glowing red street map of Los Angeles.", "lighting": "Moody blue hour background with glowing city arterial street grid below.", "replicate": "Composite chair floating above drone night cityscape.", "target": false, "img_src": "refs/egeberkina_poses/Dd1cGtOjio5/slide_4.jpg", "rank": 27}, {"post_id": "Ddwf-5kDv2y", "creator": "@keskin_bk (The Batman)", "post_title": "Robert Pattinson: The Batman Gotham Noir", "group": "ege", "slide_num": 2, "total_slides": 10, "title": "Blood-Red Cowl Shadow Profile", "shot_type": "Dual Silhouette Expressionism", "score": 96, "tier": "S-Tier", "pose": "Bruce Wayne in profile looking down in darkness with massive glowing crimson Batman shadow on wall.", "lighting": "Dual-tone red and blue gel lighting.", "replicate": "Project red light on wall behind your profile to create a colored shadow silhouette.", "target": false, "img_src": "refs/egeberkina_poses/Ddwf-5kDv2y/slide_2.jpg", "rank": 28}, {"post_id": "Ddwf-5kDv2y", "creator": "@keskin_bk (The Batman)", "post_title": "Robert Pattinson: The Batman Gotham Noir", "group": "ege", "slide_num": 7, "total_slides": 10, "title": "Gliding Down Between Skyscrapers Smoke Ring", "shot_type": "Comic Book Apex Action", "score": 96, "tier": "S-Tier", "pose": "Gliding down from cloudy night sky with cape spread wide through an illuminated circular smoke portal.", "lighting": "Backlit smoke ring glowing against rain-slicked skyscrapers.", "replicate": "Dynamic aerial composite.", "target": false, "img_src": "refs/egeberkina_poses/Ddwf-5kDv2y/slide_7.jpg", "rank": 29}, {"post_id": "DclhWPEH3pV", "creator": "@aizu.grad", "post_title": "The Brutalist Monolith (HISTORICAL)", "group": "convocation", "slide_num": 4, "total_slides": 9, "title": "Symmetrical Portico Monolith Wide", "shot_type": "Monumental Architecture", "score": 95, "tier": "S-Tier", "pose": "Standing perfectly centered on the top plaza step of monumental university building entrance.", "lighting": "Extreme wide symmetry. Dim dramatic ambient light, small figure dominating massive architectural pillars.", "replicate": "Stand dead-center in front of your main university building entrance. Shoot from 100 feet back.", "target": false, "img_src": "refs/convocation_vibe/DclhWPEH3pV/slide_4.jpg", "rank": 30}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 9, "total_slides": 15, "title": "High-Angle Ledge Crouch Over Traffic", "shot_type": "Extreme Perspective Top-Down", "score": 95, "tier": "S-Tier", "pose": "Crouching on narrow stone parapet looking up at camera, with empty highway lanes descending below.", "lighting": "Streetlamps illuminating road curves far below.", "replicate": "Crouch on wide safe terrace wall, photographer shoots down from above.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_9.jpg", "rank": 31}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 7, "total_slides": 16, "title": "Hyperspace Horizontal Light Streaks", "shot_type": "Sci-Fi Motion Blur Stance", "score": 95, "tier": "S-Tier", "pose": "Standing calm in suit and tie while horizontal white headlights streak past head at lightspeed.", "lighting": "Long exposure panning with flash freezing the subject.", "replicate": "Stand next to busy road at night. Camera on tripod, 1 second shutter, flash at start.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_7.jpg", "rank": 32}, {"post_id": "DeJ3zN8Eu8M", "creator": "@sattgramm", "post_title": "Minimalist Graphic Design & Typography Set", "group": "effects", "slide_num": 4, "total_slides": 7, "title": "Water Reflection Void with Swiss Type", "shot_type": "Album Art Masterpiece", "score": 95, "tier": "S-Tier", "pose": "Lone graduate in gown standing on thin sheet of reflective water extending into pure white horizon.", "lighting": "Perfect mirror reflection on water surface with vertical Swiss typography in borders.", "replicate": "Find a wet plaza puddle after rain, get camera level with water to capture mirror reflection.", "target": false, "img_src": "refs/effect_styles/DeJ3zN8Eu8M/slide_4.jpg", "rank": 33}, {"post_id": "DdO6eXyDlEJ", "creator": "@egeberkina (The Rock)", "post_title": "The Rock: Mythological Scale & Titans", "group": "ege", "slide_num": 5, "total_slides": 10, "title": "Planetary Barbell Ocean Wave Curl", "shot_type": "Cosmic Power Visual", "score": 95, "tier": "S-Tier", "pose": "Curling a barbell with planets Earth and Neptune on either side, bursting through crashing blue ocean waves.", "lighting": "Violent water splashes illuminated by blue lightning flashes.", "replicate": "Cosmic scale power visual.", "target": false, "img_src": "refs/egeberkina_poses/DdO6eXyDlEJ/slide_5.jpg", "rank": 34}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 6, "total_slides": 12, "title": "Shirt Rip Chest Emblem Flash", "shot_type": "Iconic Transformation Action", "score": 95, "tier": "S-Tier", "pose": "Hands violently ripping open white dress shirt and black tie to reveal glowing blue suit and 'S' chest emblem.", "lighting": "Direct flash with blue light emanating from chest.", "replicate": "Rip open dress shirt to reveal university crest t-shirt underneath.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_6.jpg", "rank": 35}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 11, "total_slides": 12, "title": "Radial Light Corona Ascension", "shot_type": "Divine Apotheosis Burst", "score": 95, "tier": "S-Tier", "pose": "Head tilted back in pure ascension surrounded by a radial corona explosion of white and blue light rays.", "lighting": "Lens zoom burst and radial bloom.", "replicate": "Add radial zoom blur on a white spotlight behind your head.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_11.jpg", "rank": 36}, {"post_id": "DdCLakEjrjF", "creator": "@egeberkina (Timoth\u00e9e)", "post_title": "Timoth\u00e9e: Tarmac Executive & Editorial Romance", "group": "ege", "slide_num": 5, "total_slides": 10, "title": "Blue Wildflower Sea & Paparazzi Flashes", "shot_type": "Celebrity Red Carpet Dreamscape", "score": 95, "tier": "S-Tier", "pose": "Suited back facing a glittering meadow of blue flowers and hundreds of distant paparazzi camera flashbulbs.", "lighting": "Flashbulbs creating a galaxy of starbursts in the dark.", "replicate": "Back view looking out at sea of phone lights.", "target": false, "img_src": "refs/egeberkina_poses/DdCLakEjrjF/slide_5.jpg", "rank": 37}, {"post_id": "Dd1cGtOjio5", "creator": "@egeberkina (Kendrick)", "post_title": "Kendrick Lamar: Conceptual Shadows & Crowns", "group": "ege", "slide_num": 10, "total_slides": 10, "title": "Blue Carpet Walk to Red Velvet Throne", "shot_type": "Royal Coronation Walk", "score": 95, "tier": "S-Tier", "pose": "Back view walking down long royal blue carpet toward a glowing red velvet throne inside cathedral hall.", "lighting": "Atmospheric cathedral lighting with crystal display cases.", "replicate": "Walk down aisle or hall toward stage podium.", "target": false, "img_src": "refs/egeberkina_poses/Dd1cGtOjio5/slide_10.jpg", "rank": 38}, {"post_id": "Ddwf-5kDv2y", "creator": "@keskin_bk (The Batman)", "post_title": "Robert Pattinson: The Batman Gotham Noir", "group": "ege", "slide_num": 6, "total_slides": 10, "title": "Empty Cinema Cinema Screen Silhouette", "shot_type": "Cinematic Meta Projection", "score": 95, "tier": "S-Tier", "pose": "Standing in empty movie theater aisle staring up at glowing cinema screen projecting his own silhouette.", "lighting": "Projector beam slicing through dusty air, red velvet seats.", "replicate": "Stand in campus lecture hall or theater looking at projector screen.", "target": false, "img_src": "refs/egeberkina_poses/Ddwf-5kDv2y/slide_6.jpg", "rank": 39}, {"post_id": "DY6C3Niiefr", "creator": "@nadhifksyfn", "post_title": "The Minimalist Postcard Catalogue", "group": "convocation", "slide_num": 1, "total_slides": 6, "title": "Catalogue Postcard 001 (Cover)", "shot_type": "Editorial Graphic Design Cover", "score": 94, "tier": "S-Tier", "pose": "Hands in suit pockets, standing flat against white textured exterior wall at night. Neutral expression.", "lighting": "Direct camera flash casting crisp drop shadow behind suit onto wall. Bodoni serif typography overlay.", "replicate": "Find any clean exterior white building wall at night. Shoot flash head-on. Add white border in Photoshop.", "target": true, "img_src": "refs/convocation_vibe/DY6C3Niiefr/slide_1.jpg", "rank": 40}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 2, "total_slides": 13, "title": "Grand Museum Staircase Stained Glass", "shot_type": "High Classical Interior", "score": 94, "tier": "S-Tier", "pose": "Walking down monumental marble staircase beneath a towering stained-glass gothic window.", "lighting": "Golden limestone interior glow. Symmetrical architectural framing.", "replicate": "Inside main university ceremonial hall or central library staircase. Shoot wide from base of stairs.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_2.jpg", "rank": 41}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 2, "total_slides": 15, "title": "Bridge Ladder Skyline Leaning Silhouette", "shot_type": "Industrial Silhouette", "score": 94, "tier": "S-Tier", "pose": "Leaning against steel maintenance ladder on bridge tower, looking over shoulder into dazzling bokeh lights.", "lighting": "Creamy circular bokeh orbs forming an ocean of light behind subject.", "replicate": "Find metal fire escape or terrace ladder against city skyline.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_2.jpg", "rank": 42}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 1, "total_slides": 14, "title": "The Horizontal Head Shake (Cover)", "shot_type": "Avant-Garde Shutter Drag", "score": 94, "tier": "S-Tier", "pose": "Stand completely still in orange satin stole against dark foliage; shake head rapidly left-to-right during exposure.", "lighting": "Shutter 1/4s. Orange satin stole pops brilliantly against deep cyan-black forest shadows.", "replicate": "Set phone camera to night mode (1 second) or pro shutter (1/4s), violently shake head while holding shoulders still.", "target": true, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_1.jpg", "rank": 43}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 12, "total_slides": 16, "title": "Mirrored Elevator Multiple Reflections", "shot_type": "Kaleidoscopic Interior Architecture", "score": 94, "tier": "S-Tier", "pose": "Lying on back inside polished stainless-steel elevator reflecting infinite distorted portraits and yellow-striped tie.", "lighting": "Overhead fluorescent elevator strip reflecting on metal walls.", "replicate": "Lie down or lean against modern stainless-steel elevator walls and shoot looking into reflections.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_12.jpg", "rank": 44}, {"post_id": "DdO6eXyDlEJ", "creator": "@egeberkina (The Rock)", "post_title": "The Rock: Mythological Scale & Titans", "group": "ege", "slide_num": 8, "total_slides": 10, "title": "Swans & Giant Angel Wings in Hot Spring", "shot_type": "Ethereal Serenity Mythos", "score": 94, "tier": "S-Tier", "pose": "Submerged in steamy geothermal pool flanked by white swans and gigantic feathered angel wings.", "lighting": "Soft misty white and cyan glow.", "replicate": "Composite angel wings behind your suit.", "target": false, "img_src": "refs/egeberkina_poses/DdO6eXyDlEJ/slide_8.jpg", "rank": 45}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 3, "total_slides": 12, "title": "Heat-Vision Glowing Blue Eyes Macro", "shot_type": "Intense Gaze Superpower Macro", "score": 94, "tier": "S-Tier", "pose": "Extreme macro of face with red heat-vision lasers charging in bright blue irises.", "lighting": "Direct flash catching sweat beads and crimson eye glow.", "replicate": "Intense close-up of eyes with subtle neon eye glow added in Photoshop.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_3.jpg", "rank": 46}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 12, "total_slides": 12, "title": "Cathedral Sacred Pillar Beam", "shot_type": "Sacred Architecture Solitude", "score": 94, "tier": "S-Tier", "pose": "Standing in full suit and flowing red cape under a single dramatic spotlight beam inside dark stone cathedral.", "lighting": "Single high-power spotlight beam illuminating dust motes in stone chamber.", "replicate": "Stand under single skylight inside campus library or chapel.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_12.jpg", "rank": 47}, {"post_id": "DdCLakEjrjF", "creator": "@egeberkina (Timoth\u00e9e)", "post_title": "Timoth\u00e9e: Tarmac Executive & Editorial Romance", "group": "ege", "slide_num": 2, "total_slides": 10, "title": "Marble Colossus Open Hands & Roses", "shot_type": "Surreal Classical Sculpture", "score": 94, "tier": "S-Tier", "pose": "Standing in black suit holding bouquet of red roses inside the giant cupped marble hands of a colossal statue.", "lighting": "Direct flash illuminating suited graduate and blue marble texture.", "replicate": "Composite yourself standing inside giant hands or beside campus monuments holding flowers.", "target": false, "img_src": "refs/egeberkina_poses/DdCLakEjrjF/slide_2.jpg", "rank": 48}, {"post_id": "DdCLakEjrjF", "creator": "@egeberkina (Timoth\u00e9e)", "post_title": "Timoth\u00e9e: Tarmac Executive & Editorial Romance", "group": "ege", "slide_num": 10, "total_slides": 10, "title": "Luminous Wildflower Trail at Night", "shot_type": "Romantic Nocturne Stride", "score": 94, "tier": "S-Tier", "pose": "Walking through path of glowing blue and pink wildflowers in suit with unbuttoned white shirt.", "lighting": "Direct flash illuminating colorful flower blossoms in pitch black nature.", "replicate": "Walk through campus floral garden at night with flash on.", "target": false, "img_src": "refs/egeberkina_poses/DdCLakEjrjF/slide_10.jpg", "rank": 49}, {"post_id": "Dd1cGtOjio5", "creator": "@egeberkina (Kendrick)", "post_title": "Kendrick Lamar: Conceptual Shadows & Crowns", "group": "ege", "slide_num": 6, "total_slides": 10, "title": "Giant Owl & Spreading Wing Shadow", "shot_type": "Symbolic Shadow Predator", "score": 94, "tier": "S-Tier", "pose": "Looking at an owl in a brass cage while a massive raptor wing shadow spreads across wall behind.", "lighting": "Low point light projecting shadow wings.", "replicate": "Composite eagle or owl wing shadows behind your silhouette.", "target": false, "img_src": "refs/egeberkina_poses/Dd1cGtOjio5/slide_6.jpg", "rank": 50}, {"post_id": "Ddwf-5kDv2y", "creator": "@keskin_bk (The Batman)", "post_title": "Robert Pattinson: The Batman Gotham Noir", "group": "ege", "slide_num": 3, "total_slides": 10, "title": "Cosmic Bat Constellation Star Cluster", "shot_type": "Cosmic Night Sky Insignia", "score": 94, "tier": "S-Tier", "pose": "Silhouette of cowl looking up at an astronomical constellation forming the exact Bat emblem in stars.", "lighting": "Deep space star clusters against black mountain horizon.", "replicate": "Silhouette looking up at night sky with custom star pattern.", "target": false, "img_src": "refs/egeberkina_poses/Ddwf-5kDv2y/slide_3.jpg", "rank": 51}, {"post_id": "Ddwf-5kDv2y", "creator": "@keskin_bk (The Batman)", "post_title": "Robert Pattinson: The Batman Gotham Noir", "group": "ege", "slide_num": 9, "total_slides": 10, "title": "Foggy Bridge Streetlamp Blood Wings", "shot_type": "Gothic Vampire Street Silhouette", "score": 94, "tier": "S-Tier", "pose": "Walking away along stone bridge railing under streetlamp, his red shadow flaring into massive demon wings.", "lighting": "Single yellow streetlamp casting long flared red shadow on wet stone.", "replicate": "Walk past stone lamppost at night.", "target": false, "img_src": "refs/egeberkina_poses/Ddwf-5kDv2y/slide_9.jpg", "rank": 52}, {"post_id": "DYUC-_8ic5c", "creator": "@rio_haidarr", "post_title": "Gotham Noir Bench Strider & Collage Set", "group": "convocation", "slide_num": 9, "total_slides": 10, "title": "Underground Concrete Garage Spot", "shot_type": "Brutalist Leading Lines", "score": 93, "tier": "A-Tier", "pose": "Standing symmetrical at the convergence point of massive concrete parking garage beams.", "lighting": "Single overhead beam in empty parking structure. Dark cold cyan color tone.", "replicate": "Go to campus underground parking lot after hours. Stand dead-center in the drive lane under one light.", "target": false, "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_9.jpg", "rank": 53}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 11, "total_slides": 13, "title": "Walking Away vs Looking Back Diptych", "shot_type": "Editorial Side-by-Side Story", "score": 93, "tier": "A-Tier", "pose": "Left: back view walking down arches. Right: over-the-shoulder gaze from behind.", "lighting": "Monochrome grading on both frames.", "replicate": "Pair a walking-away silhouette with an over-the-shoulder portrait on a single slide.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_11.jpg", "rank": 54}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 10, "total_slides": 15, "title": "Empire State Twilight Silhouette", "shot_type": "Iconic Cityscape Profile", "score": 93, "tier": "A-Tier", "pose": "Hand on steel ladder, looking across skyline toward iconic skyscraper tower.", "lighting": "Civil twilight sky transitioning from dark blue to sunset glow.", "replicate": "Shoot right as city lights turn on during blue hour.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_10.jpg", "rank": 55}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 4, "total_slides": 14, "title": "Campus Burrito Joint Beer Crush", "shot_type": "Unhinged Local Nostalgia", "score": 93, "tier": "A-Tier", "pose": "Leaning against painted wall of local campus food spot ('Breakfast Burrito Served All Day') chugging a drink in stole.", "lighting": "Direct on-camera flash against rustic campus cafe wall.", "replicate": "Go to your favorite late-night college diner or food truck in your graduation robe with direct flash.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_4.jpg", "rank": 56}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 5, "total_slides": 16, "title": "Luggage Trolley Cart Joyride", "shot_type": "Playful Luxury Chaos", "score": 93, "tier": "A-Tier", "pose": "Hanging sideways inside brass hotel luggage cart in suit & tie with infectious smile.", "lighting": "Direct flash against rich wood-paneled lobby walls.", "replicate": "If celebrating at a nice hotel or venue, hop inside the brass luggage trolley for photos.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_5.jpg", "rank": 57}, {"post_id": "DeJ3zN8Eu8M", "creator": "@sattgramm", "post_title": "Minimalist Graphic Design & Typography Set", "group": "effects", "slide_num": 3, "total_slides": 7, "title": "Minimalist Row of Graduates on White Plane", "shot_type": "Surreal High-Key Studio", "score": 93, "tier": "A-Tier", "pose": "Row of 5 graduates standing spaced apart like miniature chess pieces on infinite white plane.", "lighting": "Blown-out white ground and soft gray sky.", "replicate": "Composite group of friends onto an infinite white studio floor in Photoshop.", "target": false, "img_src": "refs/effect_styles/DeJ3zN8Eu8M/slide_3.jpg", "rank": 58}, {"post_id": "DYiqAgFGuPX", "creator": "@imanisnaps", "post_title": "CSUSM 0.5x Ultra-Wide Flash & Star Filter", "group": "effects", "slide_num": 5, "total_slides": 6, "title": "Gold '24 Charm Starburst Sparkle", "shot_type": "Optical Macro Star Glint", "score": 93, "tier": "A-Tier", "pose": "Macro close-up of gold graduation year charm on tassel exploding with a brilliant 4-point starfilter glint.", "lighting": "Sunlight reflection caught at exact specular angle through star filter.", "replicate": "Use a star filter clip on phone lens or paint 4-point starburst in Photoshop.", "target": false, "img_src": "refs/effect_styles/DYiqAgFGuPX/slide_5.jpg", "rank": 59}, {"post_id": "DdO6eXyDlEJ", "creator": "@egeberkina (The Rock)", "post_title": "The Rock: Mythological Scale & Titans", "group": "ege", "slide_num": 2, "total_slides": 10, "title": "Crystal Diamond Dumbbells Bench Press", "shot_type": "Surreal Power Metaphor", "score": 93, "tier": "A-Tier", "pose": "Lying on incline bench pressing glowing crystalline diamond weights with caustic water reflections.", "lighting": "Electric blue specular highlights on glistening muscles.", "replicate": "Symbolizes turning heavy academic pressure into polished diamonds.", "target": false, "img_src": "refs/egeberkina_poses/DdO6eXyDlEJ/slide_2.jpg", "rank": 60}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 8, "total_slides": 12, "title": "Clark Kent Bathroom Mirror Stare", "shot_type": "Dual Identity Confrontation", "score": 93, "tier": "A-Tier", "pose": "Suited Clark Kent in glasses staring into mirror where Superman stares back with steely blue eyes.", "lighting": "Cold blue bathroom mirror lighting.", "replicate": "Wear everyday glasses in foreground looking into mirror at your graduation-capped self.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_8.jpg", "rank": 61}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 10, "total_slides": 12, "title": "Hovering Above Ground Laser Plumes", "shot_type": "Volcanic Superpower Flight", "score": 93, "tier": "A-Tier", "pose": "Superman hovering motionlessly above vertical red laser plumes erupting into misty clouds.", "lighting": "Crimson ground glow and cold blue fog.", "replicate": "Vertical light shafts radiating from floor.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_10.jpg", "rank": 62}, {"post_id": "DdCLakEjrjF", "creator": "@egeberkina (Timoth\u00e9e)", "post_title": "Timoth\u00e9e: Tarmac Executive & Editorial Romance", "group": "ege", "slide_num": 6, "total_slides": 10, "title": "Vintage Limousine Door Exit", "shot_type": "Executive Arrival Motion", "score": 93, "tier": "A-Tier", "pose": "Stepping out of vintage black limousine holding single red rose, flash freezing movement with light trail.", "lighting": "Direct flash on velvet lapel and chrome car trim.", "replicate": "Step out of car door in your suit with flash firing.", "target": false, "img_src": "refs/egeberkina_poses/DdCLakEjrjF/slide_6.jpg", "rank": 63}, {"post_id": "Dd1cGtOjio5", "creator": "@egeberkina (Kendrick)", "post_title": "Kendrick Lamar: Conceptual Shadows & Crowns", "group": "ege", "slide_num": 5, "total_slides": 10, "title": "City Grid Double-Exposure Profile", "shot_type": "Mind & City Fusion Double-Exposure", "score": 93, "tier": "A-Tier", "pose": "Kendrick's sleeping profile head fused with illuminated night boulevard and vintage cars.", "lighting": "Classic film double exposure blend mode.", "replicate": "Double exposure blending your profile with your university campus night lights.", "target": false, "img_src": "refs/egeberkina_poses/Dd1cGtOjio5/slide_5.jpg", "rank": 64}, {"post_id": "Ddwf-5kDv2y", "creator": "@keskin_bk (The Batman)", "post_title": "Robert Pattinson: The Batman Gotham Noir", "group": "ege", "slide_num": 5, "total_slides": 10, "title": "Star-Trail Light Vortex Stance", "shot_type": "Long Exposure Vortex", "score": 93, "tier": "A-Tier", "pose": "Side profile in suit surrounded by circular long-exposure light-speed star trails rushing past.", "lighting": "Long exposure swirl blur with dark suited silhouette.", "replicate": "Circular light trail overlay in Photoshop.", "target": false, "img_src": "refs/egeberkina_poses/Ddwf-5kDv2y/slide_5.jpg", "rank": 65}, {"post_id": "DY6C3Niiefr", "creator": "@nadhifksyfn", "post_title": "The Minimalist Postcard Catalogue", "group": "convocation", "slide_num": 6, "total_slides": 6, "title": "Magazine Spread Window Frame & Type", "shot_type": "Editorial Lookbook Spread", "score": 92, "tier": "A-Tier", "pose": "Left page: standing beside tall window frame in black tunic. Right page: typography art with graduation date.", "lighting": "Soft natural window light falling across cheek and hand on doorknob.", "replicate": "Format slide as a two-page open book spread in Photoshop.", "target": false, "img_src": "refs/convocation_vibe/DY6C3Niiefr/slide_6.jpg", "rank": 66}, {"post_id": "DclhWPEH3pV", "creator": "@aizu.grad", "post_title": "The Brutalist Monolith (HISTORICAL)", "group": "convocation", "slide_num": 7, "total_slides": 9, "title": "Curved Concrete Archway Lean", "shot_type": "Architectural Geometry Portrait", "score": 92, "tier": "A-Tier", "pose": "Dutch-angle tilt: leaning along the curve of a massive concrete brutalist staircase railing, looking down through glasses.", "lighting": "Warm ambient sunset fill on face against dark curved concrete shadows.", "replicate": "Lean your forearm along a curved stone wall/staircase. Tilt camera 25 degrees.", "target": false, "img_src": "refs/convocation_vibe/DclhWPEH3pV/slide_7.jpg", "rank": 67}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 8, "total_slides": 13, "title": "Family Candid Split Tribute", "shot_type": "Emotional Storytelling", "score": 92, "tier": "A-Tier", "pose": "Top: close-up smiling with parents in B&W. Bottom: full family portrait standing outside hall.", "lighting": "Natural daylight street documentary style.", "replicate": "Capture real laughing moments with your parents/mentors \u2014 it balances out the heavy aura flexes.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_8.jpg", "rank": 68}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 7, "total_slides": 15, "title": "Seated River Ledge Contemplation", "shot_type": "Quiet Triumph Silhouette", "score": 92, "tier": "A-Tier", "pose": "Seated on the stone ledge looking out over river reflections, mortarboard cap sharp against white water lights.", "lighting": "Deep dark silhouette with reflective river glow.", "replicate": "Sit at the edge of a high retaining wall or terrace ledge looking into the distance.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_7.jpg", "rank": 69}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 11, "total_slides": 14, "title": "Brick Campus Monument Smoking", "shot_type": "Subversive Institution Portrait", "score": 92, "tier": "A-Tier", "pose": "Leaning elbow on university entrance brick monument ('UC'), cigarette between fingers, unbothered smirk.", "lighting": "Dusk street flash.", "replicate": "Lean casually against your university entrance stone sign.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_11.jpg", "rank": 70}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 9, "total_slides": 16, "title": "Medal Pressed to Frosted Steamy Glass", "shot_type": "Atmospheric Texture Macro", "score": 92, "tier": "A-Tier", "pose": "Hand holding graduation medallion pressed flat against steamy or frosted glass window.", "lighting": "Silhouetted hand with diffused glowing background.", "replicate": "Press hand and medal against shower door, car window, or frosted glass partition.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_9.jpg", "rank": 71}, {"post_id": "DeJ3zN8Eu8M", "creator": "@sattgramm", "post_title": "Minimalist Graphic Design & Typography Set", "group": "effects", "slide_num": 5, "total_slides": 7, "title": "Isometric Sash & Cap Flat-Lay (Target Requested)", "shot_type": "Graphic Design Portfolio Flat-Lay", "score": 92, "tier": "A-Tier", "pose": "Overhead isometric view of custom embroidered stole and mortarboard cap neatly arranged on mauve cardstock.", "lighting": "Soft studio light with subtle tilt-shift edge blur. Clean typography overlays ('DEHIDRASI', 'EVALUASI').", "replicate": "Lay stole and cap on clean colored paper or desk. Shoot directly from above. Add minimalist text in Photoshop.", "target": true, "img_src": "refs/effect_styles/DeJ3zN8Eu8M/slide_5.jpg", "rank": 72}, {"post_id": "DdO6eXyDlEJ", "creator": "@egeberkina (The Rock)", "post_title": "The Rock: Mythological Scale & Titans", "group": "ege", "slide_num": 6, "total_slides": 10, "title": "Volcanic Summit God Stance", "shot_type": "Elemental Deity Profile", "score": 92, "tier": "A-Tier", "pose": "Standing atop dark volcanic rock peak surrounded by billowing blue and magenta storm clouds.", "lighting": "Backlit by glowing magenta sunset from below peak.", "replicate": "Composite yourself atop a mountain summit above clouds.", "target": false, "img_src": "refs/egeberkina_poses/DdO6eXyDlEJ/slide_6.jpg", "rank": 73}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 2, "total_slides": 12, "title": "Supersonic City Flight Light Streak", "shot_type": "Speed Trail Motion", "score": 92, "tier": "A-Tier", "pose": "Flying horizontally at supersonic speed over night city grid with red cape motion blur.", "lighting": "City streetlights streaking horizontally.", "replicate": "Horizontal flight motion composite.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_2.jpg", "rank": 74}, {"post_id": "DdCLakEjrjF", "creator": "@egeberkina (Timoth\u00e9e)", "post_title": "Timoth\u00e9e: Tarmac Executive & Editorial Romance", "group": "ege", "slide_num": 4, "total_slides": 10, "title": "Vintage Chopper Motorcycle at Night", "shot_type": "Rebel Rockstar Nocturne", "score": 92, "tier": "A-Tier", "pose": "Sitting astride a classic chrome motorcycle in black tank top and dress trousers under blue sky.", "lighting": "Flash glinting on chrome handlebars and engine block.", "replicate": "Pose on motorcycle or classic car with direct flash.", "target": false, "img_src": "refs/egeberkina_poses/DdCLakEjrjF/slide_4.jpg", "rank": 75}, {"post_id": "Dd1cGtOjio5", "creator": "@egeberkina (Kendrick)", "post_title": "Kendrick Lamar: Conceptual Shadows & Crowns", "group": "ege", "slide_num": 2, "total_slides": 10, "title": "Diamond Barbed-Wire Crown Macro", "shot_type": "Album Iconography Macro", "score": 92, "tier": "A-Tier", "pose": "Macro forehead crop wearing glittering blue diamond crown of thorns with blue reflections in eyes.", "lighting": "Direct flash catching diamond sparkle facets.", "replicate": "Macro crop of your eyes and graduation cap edge with diamond glints added.", "target": false, "img_src": "refs/egeberkina_poses/Dd1cGtOjio5/slide_2.jpg", "rank": 76}, {"post_id": "Dd1cGtOjio5", "creator": "@egeberkina (Kendrick)", "post_title": "Kendrick Lamar: Conceptual Shadows & Crowns", "group": "ege", "slide_num": 9, "total_slides": 10, "title": "Electric Blue Tennis Court Levitating Orbs", "shot_type": "Sci-Fi Sports Surrealism", "score": 92, "tier": "A-Tier", "pose": "Standing in all-white on an electric blue tennis court surrounded by levitating floating purple spheres.", "lighting": "Electric blue floodlights and motion trails.", "replicate": "Pose on campus tennis or basketball court at night.", "target": false, "img_src": "refs/egeberkina_poses/Dd1cGtOjio5/slide_9.jpg", "rank": 77}, {"post_id": "Ddwf-5kDv2y", "creator": "@keskin_bk (The Batman)", "post_title": "Robert Pattinson: The Batman Gotham Noir", "group": "ege", "slide_num": 8, "total_slides": 10, "title": "High-Angle Direct Down Stare Vertigo", "shot_type": "Top-Down High Fashion Stare", "score": 92, "tier": "A-Tier", "pose": "Looking straight up into camera positioned overhead, surrounded by vertical motion blur streaks.", "lighting": "Hard overhead key light with motion streak.", "replicate": "Lie on back or stand looking straight up into lens.", "target": false, "img_src": "refs/egeberkina_poses/Ddwf-5kDv2y/slide_8.jpg", "rank": 78}, {"post_id": "DYUC-_8ic5c", "creator": "@rio_haidarr", "post_title": "Gotham Noir Bench Strider & Collage Set", "group": "convocation", "slide_num": 2, "total_slides": 10, "title": "Surreal Ripped-Paper Grass Cutout", "shot_type": "Creative Mixed-Media Collage", "score": 91, "tier": "A-Tier", "pose": "Lying flat on your back on manicured green lawn in suit & cap, looking up. Photographed overhead.", "lighting": "Even daylight. Cut horizontally across a black-and-white studio suit portrait using Photoshop ripped paper brush.", "replicate": "Take one standard suit studio shot, one overhead grass shot. Rip mask in Photoshop with drop-shadow.", "target": false, "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_2.jpg", "rank": 79}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 9, "total_slides": 13, "title": "Brotherhood Laughing Candid (B&W)", "shot_type": "Pure Authentic Celebration", "score": 91, "tier": "A-Tier", "pose": "Arm around brother/best friend, head thrown back laughing spontaneously.", "lighting": "Medium-format black and white documentary portrait.", "replicate": "Have photographer talk and joke with you and your best friend to catch a genuine laugh.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_9.jpg", "rank": 80}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 3, "total_slides": 15, "title": "Outer Pier Stone Pillar Profile", "shot_type": "Environmental Architecture Scale", "score": 91, "tier": "A-Tier", "pose": "Standing on the very stone corner of a monumental bridge tower overlooking the river and distant skyline.", "lighting": "Water reflections mirroring city skyscrapers.", "replicate": "Full-body wide shot where human figure is small against monumental stone arches.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_3.jpg", "rank": 81}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 8, "total_slides": 14, "title": "Red Taillight Flash Horror Stare", "shot_type": "Experimental Giallo Horror Tone", "score": 91, "tier": "A-Tier", "pose": "Looking straight down from high angle bathed in harsh, bloody crimson-red illumination.", "lighting": "Car rear taillight or red gel flash creating intense monochrome red horror wash.", "replicate": "Stand behind a parked car with brake lights on in the dark. Shoot downward.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_8.jpg", "rank": 82}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 3, "total_slides": 16, "title": "Blinding Golden Energy Cross Silhouette", "shot_type": "Pure Abstract Kinetic Light", "score": 91, "tier": "A-Tier", "pose": "Standing figure transformed into a blinding cross of golden light by rapid camera zoom during exposure.", "lighting": "Zoom-burst: twisting zoom lens during 1/2s shutter while flash fires.", "replicate": "Set zoom lens to 24mm, press shutter (1/2s), violently zoom in to 70mm while standing still.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_3.jpg", "rank": 83}, {"post_id": "DeJ3zN8Eu8M", "creator": "@sattgramm", "post_title": "Minimalist Graphic Design & Typography Set", "group": "effects", "slide_num": 1, "total_slides": 7, "title": "Hood Silhouette in Blue Mist", "shot_type": "16:9 Widescreen Cinema", "score": 91, "tier": "A-Tier", "pose": "Back-profile silhouette wearing graduation hood against smooth blue mist gradient.", "lighting": "Studio gradient backdrop with clean tracked lowercase typography.", "replicate": "Shoot back silhouette against blue sky or backdrop. Crop to 16:9.", "target": false, "img_src": "refs/effect_styles/DeJ3zN8Eu8M/slide_1.jpg", "rank": 84}, {"post_id": "DYiqAgFGuPX", "creator": "@imanisnaps", "post_title": "CSUSM 0.5x Ultra-Wide Flash & Star Filter", "group": "effects", "slide_num": 1, "total_slides": 6, "title": "Stepping Up Stairs in Flare Denim & Blazer", "shot_type": "High Fashion Streetwear Walk", "score": 91, "tier": "A-Tier", "pose": "Stepping up outdoor stairs: brown blazer, blue wash flare jeans, sunglasses, flowing unzipped gown.", "lighting": "High-angle direct flash with golden afternoon sun shining through trees.", "replicate": "Wear flared denim and vintage blazer underneath your graduation gown for a retro 70s rockstar vibe.", "target": false, "img_src": "refs/effect_styles/DYiqAgFGuPX/slide_1.jpg", "rank": 85}, {"post_id": "DdO6eXyDlEJ", "creator": "@egeberkina (The Rock)", "post_title": "The Rock: Mythological Scale & Titans", "group": "ege", "slide_num": 9, "total_slides": 10, "title": "Floating Boxing Ring in Dark Abyss", "shot_type": "Minimalist Gladiator Arena", "score": 91, "tier": "A-Tier", "pose": "Lone fighter standing in illuminated square ring floating in an endless dark void.", "lighting": "Top-down square spotlight in pitch black space.", "replicate": "Minimalist solitary victor visual.", "target": false, "img_src": "refs/egeberkina_poses/DdO6eXyDlEJ/slide_9.jpg", "rank": 86}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 7, "total_slides": 12, "title": "Lone Foggy Skyscraper Canyon Stride", "shot_type": "Brutalist Urban Scale", "score": 91, "tier": "A-Tier", "pose": "Tiny figure in billowing red cape walking along street between towering dark skyscraper silhouettes in blue fog.", "lighting": "Muted cold blue foggy atmospheric perspective.", "replicate": "Walk down street flanked by tall campus buildings in morning fog.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_7.jpg", "rank": 87}, {"post_id": "DdCLakEjrjF", "creator": "@egeberkina (Timoth\u00e9e)", "post_title": "Timoth\u00e9e: Tarmac Executive & Editorial Romance", "group": "ege", "slide_num": 7, "total_slides": 10, "title": "Runway Wide Coat Motion Blur Walk", "shot_type": "High Fashion Runway Motion", "score": 91, "tier": "A-Tier", "pose": "Striding down illuminated blue runway in sharp oversized black coat with motion blur trails.", "lighting": "Low shutter drag with runway spotlights.", "replicate": "Fast walking pace toward camera down empty campus walkway on 1/8s shutter.", "target": false, "img_src": "refs/egeberkina_poses/DdCLakEjrjF/slide_7.jpg", "rank": 88}, {"post_id": "Dd1cGtOjio5", "creator": "@egeberkina (Kendrick)", "post_title": "Kendrick Lamar: Conceptual Shadows & Crowns", "group": "ege", "slide_num": 8, "total_slides": 10, "title": "Holding Planet Earth with SZA at Dusk", "shot_type": "Cosmic Partnership Allegory", "score": 91, "tier": "A-Tier", "pose": "Kendrick and SZA holding open hands toward glowing miniature Earth floating between them at twilight.", "lighting": "Soft pastel dusk with glowing blue celestial orb.", "replicate": "Pose with your graduation partner or friend holding a glowing sphere.", "target": false, "img_src": "refs/egeberkina_poses/Dd1cGtOjio5/slide_8.jpg", "rank": 89}, {"post_id": "DY6C3Niiefr", "creator": "@nadhifksyfn", "post_title": "The Minimalist Postcard Catalogue", "group": "convocation", "slide_num": 3, "total_slides": 6, "title": "Blown-Out Sun Halo Silhouette", "shot_type": "High-Key Backlit Silhouette", "score": 90, "tier": "A-Tier", "pose": "Subject seated in profile looking up against a blinding white sky.", "lighting": "Expose for the dark silhouette while the sun or bright overcast sky blows out to pure pure white.", "replicate": "Shoot low-angle against bright midday sun. Drop shadows to -100 in Lightroom.", "target": false, "img_src": "refs/convocation_vibe/DY6C3Niiefr/slide_3.jpg", "rank": 90}, {"post_id": "DclhWPEH3pV", "creator": "@aizu.grad", "post_title": "The Brutalist Monolith (HISTORICAL)", "group": "convocation", "slide_num": 5, "total_slides": 9, "title": "Spiral Stairwell Vertigo View", "shot_type": "Geometric Downward Perspective", "score": 90, "tier": "A-Tier", "pose": "Looking straight down from top of circular staircase at graduate holding medal.", "lighting": "High contrast black and white with red title text 'REMINDS THE GRADUATE'.", "replicate": "Find a spiral or square stairwell in library/auditorium. Lean over railing and shoot straight down.", "target": false, "img_src": "refs/convocation_vibe/DclhWPEH3pV/slide_5.jpg", "rank": 91}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 1, "total_slides": 13, "title": "Gothic Arched Portico Stance (B&W)", "shot_type": "Classic Black & White Architecture", "score": 90, "tier": "A-Tier", "pose": "Hands in pockets, standing in deep gothic archway entrance, looking slightly to right with wireframe glasses.", "lighting": "Diffused overcast light entering archway, rich textured stones in monochrome.", "replicate": "Find stone archway or doorway on campus. Hands in pockets, stand 1 step inside the shadow.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_1.jpg", "rank": 92}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 13, "total_slides": 13, "title": "Behind-The-Scenes Hood Adjustment", "shot_type": "Candid Documentary Preparation", "score": 90, "tier": "A-Tier", "pose": "Friend standing behind carefully fixing the hood and smoothing collar before ceremony.", "lighting": "Natural street candid, beautiful documentary authenticity.", "replicate": "Have someone photograph your friend or parent pinning your sash or fixing your mortarboard.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_13.jpg", "rank": 93}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 13, "total_slides": 15, "title": "Full-Body Robe Stride on Pier", "shot_type": "Hero Full-Length", "score": 90, "tier": "A-Tier", "pose": "Full length standing on bridge stone pier, cap on, gown buttoned, city lights glowing behind.", "lighting": "Even fill from distant urban light wash.", "replicate": "Full-body night shot with complete gown visible.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_13.jpg", "rank": 94}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 7, "total_slides": 14, "title": "Overhead Grass Cigarette Lighter Flare", "shot_type": "Grunge High-Angle Film", "score": 90, "tier": "A-Tier", "pose": "Sitting cross-legged on lawn looking up while flicking a lighter with flame bursting to life.", "lighting": "Golden flame illuminating fingers and face from close range.", "replicate": "Shoot overhead looking down as you strike a lighter.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_7.jpg", "rank": 95}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 12, "total_slides": 14, "title": "Hard Flash Direct Smoke Exhale", "shot_type": "Direct Flash Editorial Smoke", "score": 90, "tier": "A-Tier", "pose": "Head tilted back, puff of smoke rising into darkness, direct flash illuminating satin stole and collar.", "lighting": "Direct flash against pitch black.", "replicate": "Direct flash face portrait while exhaling smoke or mist.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_12.jpg", "rank": 96}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 14, "total_slides": 16, "title": "Empty Circular Lobby Fisheye", "shot_type": "Extreme Wide Interior Geometry", "score": 90, "tier": "A-Tier", "pose": "Standing dead-center in massive marble rotunda lobby with curved pillars circling around.", "lighting": "Interior spotlights creating starbursts on floor.", "replicate": "0.5x ultra-wide lens standing directly under circular atrium ceiling.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_14.jpg", "rank": 97}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 14, "total_slides": 16, "title": "The Raw Cap Toss (Baseline Photo)", "shot_type": "Real Photo Before CGI Explosion", "score": 90, "tier": "A-Tier", "pose": "The original jumping cap throw before the explosion was composited into Slide 1.", "lighting": "Authentic daylight cap toss.", "replicate": "This proves you only need ONE good standard cap toss photo to create an epic movie poster.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_14.jpg", "rank": 98}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 5, "total_slides": 12, "title": "Shattered Mirror Fragment Multi-Face", "shot_type": "Psychological Multi-Angle Mirror", "score": 90, "tier": "A-Tier", "pose": "Back facing camera, looking into shattered mirror shards reflecting dozens of intense Cavill faces.", "lighting": "Moody direct flash on glass edges.", "replicate": "Photoshop shattered glass overlay reflecting different face angles.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_5.jpg", "rank": 99}, {"post_id": "Dd1cGtOjio5", "creator": "@egeberkina (Kendrick)", "post_title": "Kendrick Lamar: Conceptual Shadows & Crowns", "group": "ege", "slide_num": 3, "total_slides": 10, "title": "Blue Scrub Clones Theatrical Stage", "shot_type": "Theatrical Concept Drama", "score": 90, "tier": "A-Tier", "pose": "Multiple ghostly blue clone figures in scrubs sitting on chairs around a collapsed body under red spotlight.", "lighting": "Single overhead theatrical spotlight pool.", "replicate": "Theatrical stage lighting with multiple exposure clones.", "target": false, "img_src": "refs/egeberkina_poses/Dd1cGtOjio5/slide_3.jpg", "rank": 100}, {"post_id": "DYUC-_8ic5c", "creator": "@rio_haidarr", "post_title": "Gotham Noir Bench Strider & Collage Set", "group": "convocation", "slide_num": 8, "total_slides": 10, "title": "Cufflink & Watch Adjustment Portrait", "shot_type": "Classic Editorial Luxury Detail", "score": 89, "tier": "A-Tier", "pose": "Waist-up profile looking up toward night sky while adjusting watch strap with both hands.", "lighting": "Clean rim light separating hair from darkness, soft fill on jawline. Satin collar reflection.", "replicate": "The definitive flex shot for your watch and rings. Look up toward campus spotlights.", "target": false, "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_8.jpg", "rank": 101}, {"post_id": "DY6C3Niiefr", "creator": "@nadhifksyfn", "post_title": "The Minimalist Postcard Catalogue", "group": "convocation", "slide_num": 5, "total_slides": 6, "title": "Winding Stone Staircase Overhead Wide", "shot_type": "Architectural Environmental Scale", "score": 89, "tier": "A-Tier", "pose": "Graduate standing on winding cobblestone garden steps, tiny in frame amidst curved concrete walls and moss.", "lighting": "Overhead high-angle perspective, natural diffused green/stone tones.", "replicate": "Have photographer stand at top of campus amphitheater or garden stairs while you pause halfway down.", "target": false, "img_src": "refs/convocation_vibe/DY6C3Niiefr/slide_5.jpg", "rank": 102}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 5, "total_slides": 13, "title": "Colonnade Arch Pillar Lean", "shot_type": "Architectural Portrait Framing", "score": 89, "tier": "A-Tier", "pose": "Leaning back against stone column inside long vaulted walkway, hands in pockets, looking into distance.", "lighting": "Golden ambient light bouncing off cream stone pillars.", "replicate": "Lean shoulder against stone column. Let the corridor recede behind you into distance.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_5.jpg", "rank": 103}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 2, "total_slides": 14, "title": "Lying on Grass Typing on Laptop", "shot_type": "Exhausted Academic Candid", "score": 89, "tier": "A-Tier", "pose": "Lying down on lawn in black dress and graduation stole, typing on laptop with thesis papers scattered around.", "lighting": "Overcast daylight on deep green grass.", "replicate": "Scatter study notes, notebook, and laptop on the grass, lie down and pretend to type in full graduation fit.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_2.jpg", "rank": 104}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 10, "total_slides": 14, "title": "Wind-Blown Low-Angle Silhouette", "shot_type": "Ethereal Sky Profile", "score": 89, "tier": "A-Tier", "pose": "Low angle looking up at profile against pale blue overcast sky, hair blowing wildly across cheek.", "lighting": "Clean silhouette contrast against white sky.", "replicate": "Camera at hip level pointing up into open sky on a windy day.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_10.jpg", "rank": 105}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 6, "total_slides": 16, "title": "Amber Double-Exposure Ghost Stride", "shot_type": "Multiple Exposure Silhouette", "score": 89, "tier": "A-Tier", "pose": "Translucent layered silhouettes walking across each other with warm amber light bleed.", "lighting": "In-camera double exposure or Photoshop opacity blend.", "replicate": "Take two photos on a dark background and blend them with 'Screen' mode in Photoshop.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_6.jpg", "rank": 106}, {"post_id": "DdO6eXyDlEJ", "creator": "@egeberkina (The Rock)", "post_title": "The Rock: Mythological Scale & Titans", "group": "ege", "slide_num": 3, "total_slides": 10, "title": "Brahma Bull Sunglasses Macro", "shot_type": "Iconic Eyewear Macro", "score": 89, "tier": "A-Tier", "pose": "Extreme close-up of face with mirrored sunglasses reflecting a charging bull in a desert.", "lighting": "Harsh studio direct flash on facial texture.", "replicate": "Close-up of your face wearing dark sunglasses reflecting your university campus in the lenses.", "target": false, "img_src": "refs/egeberkina_poses/DdO6eXyDlEJ/slide_3.jpg", "rank": 107}, {"post_id": "DdCLakEjrjF", "creator": "@egeberkina (Timoth\u00e9e)", "post_title": "Timoth\u00e9e: Tarmac Executive & Editorial Romance", "group": "ege", "slide_num": 3, "total_slides": 10, "title": "Sweaty Skin & Rose Petals Macro", "shot_type": "Intimate Editorial Fashion Crop", "score": 89, "tier": "A-Tier", "pose": "Macro close-up of face surrounded by crushed bleeding red roses, direct flash on intense stare.", "lighting": "Harsh flash highlighting skin texture and red rose petals.", "replicate": "Hold bouquet close to face, shoot extreme close-up with direct phone flash.", "target": false, "img_src": "refs/egeberkina_poses/DdCLakEjrjF/slide_3.jpg", "rank": 108}, {"post_id": "Ddwf-5kDv2y", "creator": "@keskin_bk (The Batman)", "post_title": "Robert Pattinson: The Batman Gotham Noir", "group": "ege", "slide_num": 4, "total_slides": 10, "title": "Midnight Diner Booth Coffee Prism", "shot_type": "Neo-Noir Diner Solitude", "score": 89, "tier": "A-Tier", "pose": "Batman sitting in a retro booth drinking coffee across from blurred neon figures.", "lighting": "Cool cyan diner table glow with prismatic lens blur.", "replicate": "Celebrate in retro booth diner in your suit late at night.", "target": false, "img_src": "refs/egeberkina_poses/Ddwf-5kDv2y/slide_4.jpg", "rank": 109}, {"post_id": "DYUC-_8ic5c", "creator": "@rio_haidarr", "post_title": "Gotham Noir Bench Strider & Collage Set", "group": "convocation", "slide_num": 4, "total_slides": 10, "title": "Gown Billow Shutter Drag", "shot_type": "Low-Light Motion Trail", "score": 88, "tier": "A-Tier", "pose": "Three-quarter turn, swinging gown off one shoulder in an aggressive whip movement.", "lighting": "Shutter speed 1/8s. Flash fires first, followed by ambient drag to streak the white shirt and sleeve.", "replicate": "Swing the gown off your shoulder right as the phone camera snaps on slow shutter.", "target": false, "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_4.jpg", "rank": 110}, {"post_id": "DY6C3Niiefr", "creator": "@nadhifksyfn", "post_title": "The Minimalist Postcard Catalogue", "group": "convocation", "slide_num": 2, "total_slides": 6, "title": "Seated Knee & Loafer Detail Postcard", "shot_type": "Luxury Accessory Macro", "score": 88, "tier": "A-Tier", "pose": "Seated low-angle crop: hands clasped over knees, showing patent leather dress shoes, medal ribbon hanging.", "lighting": "Harsh top-down flash illuminating the fabric texture, gold watch, and shoe polish.", "replicate": "Sit on low steps, shoot from waist down with direct flash. Overlay subtitle: '(002) Graduation Post Card'.", "target": false, "img_src": "refs/convocation_vibe/DY6C3Niiefr/slide_2.jpg", "rank": 111}, {"post_id": "DclhWPEH3pV", "creator": "@aizu.grad", "post_title": "The Brutalist Monolith (HISTORICAL)", "group": "convocation", "slide_num": 6, "total_slides": 9, "title": "Nine-Tile Avant-Garde Contact Sheet", "shot_type": "Experimental Thumbnail Grid", "score": 88, "tier": "A-Tier", "pose": "9 square frames showing different angles: cap held to side, low-angle stairs, close-up spectacles, looking down.", "lighting": "Mix of harsh flash and dramatic shadows arranged in a 3x3 layout.", "replicate": "Combine your 9 most intense outtakes into a 3x3 grid slide.", "target": false, "img_src": "refs/convocation_vibe/DclhWPEH3pV/slide_6.jpg", "rank": 112}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 3, "total_slides": 13, "title": "Gothic Arched Portico (Color Version)", "shot_type": "Warm Editorial Portrait", "score": 88, "tier": "A-Tier", "pose": "Color edition of Slide 1 showing the crimson red interior lining of the graduation hood.", "lighting": "Warm limestone tones contrasting with crisp black graduation gown.", "replicate": "Always keep a color and B&W variant of your best architectural portrait.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_3.jpg", "rank": 113}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 8, "total_slides": 15, "title": "Through The Steel Arches Framing", "shot_type": "Framing Within Framing", "score": 88, "tier": "A-Tier", "pose": "Climbing maintenance ladder framed through curved steel I-beams of bridge superstructure.", "lighting": "Urban city lights visible through steel geometry.", "replicate": "Shoot through architectural frames (pillars, railings, archways) to create depth.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_8.jpg", "rank": 114}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 5, "total_slides": 14, "title": "Slow-Shutter Arm Swing Glow", "shot_type": "Kinetic Silk Light Blur", "score": 88, "tier": "A-Tier", "pose": "Swinging arms wide in dark forest; slow shutter turns the yellow satin stole into glowing light ribbons.", "lighting": "1/8s exposure with weak fill light.", "replicate": "Move your arms in circles on a slow exposure so the satin stole paints light trails.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_5.jpg", "rank": 115}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 14, "total_slides": 14, "title": "Melancholy Off-Camera Stare", "shot_type": "Emotional Nostalgia Portrait", "score": 88, "tier": "A-Tier", "pose": "Waist-up portrait looking off-camera against blurred pine tree trunks, stole glowing gold.", "lighting": "Soft evening daylight.", "replicate": "A thoughtful, reflective portrait capturing the bittersweet feeling of graduating.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_14.jpg", "rank": 116}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 10, "total_slides": 16, "title": "Fastening Shirt Cuff Motion Blur (B&W)", "shot_type": "Kinetic Fashion Detail", "score": 88, "tier": "A-Tier", "pose": "Waist-up crop: hands rapidly adjusting shirt cuffs and watch in high-speed motion blur.", "lighting": "High contrast B&W with flash.", "replicate": "Rapidly button cuffs back and forth on a 1/8s exposure.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_10.jpg", "rank": 117}, {"post_id": "DYiqAgFGuPX", "creator": "@imanisnaps", "post_title": "CSUSM 0.5x Ultra-Wide Flash & Star Filter", "group": "effects", "slide_num": 6, "total_slides": 6, "title": "Staircase Ascent Full Environmental", "shot_type": "Campus Stride Wide", "score": 88, "tier": "A-Tier", "pose": "Wider variation of Slide 1 walking up concrete campus stairs beneath palm trees and blue sky.", "lighting": "Direct flash fill against daylight sky.", "replicate": "Walk up stairs with gown flying.", "target": false, "img_src": "refs/effect_styles/DYiqAgFGuPX/slide_6.jpg", "rank": 118}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 15, "total_slides": 16, "title": "Exhausted On Turf Flat On Back", "shot_type": "Exhausted Relief Posture", "score": 88, "tier": "A-Tier", "pose": "Lying completely flat on back along the white turf yard-line with arms splayed in sweet relief.", "lighting": "Overhead daylight on green turf.", "replicate": "Lie flat on the turf line: 'I finally finished this degree'.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_15.jpg", "rank": 119}, {"post_id": "Dd7MxBWjrrG", "creator": "@egeberkina (Superman)", "post_title": "Henry Cavill: Superman & Dual Identities", "group": "ege", "slide_num": 9, "total_slides": 12, "title": "Prism Face Multi-Exposure (Red & Blue)", "shot_type": "Color Split Optical Blur", "score": 88, "tier": "A-Tier", "pose": "Triplicate faces shifting across red and blue color gradient background.", "lighting": "Studio color gel split lighting.", "replicate": "Triple exposure in Photoshop with red and cyan color shifts.", "target": false, "img_src": "refs/egeberkina_poses/Dd7MxBWjrrG/slide_9.jpg", "rank": 120}, {"post_id": "DdCLakEjrjF", "creator": "@egeberkina (Timoth\u00e9e)", "post_title": "Timoth\u00e9e: Tarmac Executive & Editorial Romance", "group": "ege", "slide_num": 9, "total_slides": 10, "title": "Black Turtleneck Studio Head Turn", "shot_type": "Minimalist Chic Studio Portrait", "score": 88, "tier": "A-Tier", "pose": "Profile in black turtleneck with head-turn motion blur against electric blue gradient background.", "lighting": "Clean studio rim light on jawline.", "replicate": "Wear black turtleneck under blazer with clean studio light.", "target": false, "img_src": "refs/egeberkina_poses/DdCLakEjrjF/slide_9.jpg", "rank": 121}, {"post_id": "DYUC-_8ic5c", "creator": "@rio_haidarr", "post_title": "Gotham Noir Bench Strider & Collage Set", "group": "convocation", "slide_num": 10, "total_slides": 10, "title": "Direct Flash Night Skyline Distance", "shot_type": "Night Flash Landscape", "score": 87, "tier": "B-Tier", "pose": "Standing right-third of frame in white shirt and tie, looking off-camera.", "lighting": "Direct on-camera flash on subject; background falls off into deep black with distant illuminated office towers.", "replicate": "Campus lawn with city buildings in background. Flash ON, ISO 400.", "target": false, "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_10.jpg", "rank": 122}, {"post_id": "DY6C3Niiefr", "creator": "@nadhifksyfn", "post_title": "The Minimalist Postcard Catalogue", "group": "convocation", "slide_num": 4, "total_slides": 6, "title": "Six-Frame Contact Sheet Moodboard", "shot_type": "Curated Mini-Gallery Grid", "score": 87, "tier": "B-Tier", "pose": "Numbered collection of 6 micro-photos: laughing with friends, clasping hands, tunnel silhouette, bouquet.", "lighting": "Clean white background layout with numbered catalog markers (1) through (6).", "replicate": "Use an Instagram story template or Canva grid to combine your 6 favorite candid micro-moments.", "target": false, "img_src": "refs/convocation_vibe/DY6C3Niiefr/slide_4.jpg", "rank": 123}, {"post_id": "DclhWPEH3pV", "creator": "@aizu.grad", "post_title": "The Brutalist Monolith (HISTORICAL)", "group": "convocation", "slide_num": 9, "total_slides": 9, "title": "Campus Crest Monument at Twilight", "shot_type": "Symbolic Farewell", "score": 87, "tier": "B-Tier", "pose": "Standing beside towering carved stone university crest sculpture. Mortarboard cap laid resting on ground at feet.", "lighting": "Dusk sky with dark tree canopy. Flash on statue and graduate.", "replicate": "Place your cap on the ground in front of university landmark statue, stand looking past camera.", "target": false, "img_src": "refs/convocation_vibe/DclhWPEH3pV/slide_9.jpg", "rank": 124}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 7, "total_slides": 13, "title": "Colonnade Half-Body Profile", "shot_type": "Clean Editorial Half-Shot", "score": 87, "tier": "B-Tier", "pose": "Waist-up profile standing in archways, wireframe glasses catching light, red satin hood collar prominent.", "lighting": "Soft natural side lighting.", "replicate": "Clean half-body portrait showcasing the graduation hood and jewelry.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_7.jpg", "rank": 125}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 14, "total_slides": 15, "title": "Flash Profile Shutter Streak", "shot_type": "Experimental Shutter Flare", "score": 87, "tier": "B-Tier", "pose": "Side profile head turn with horizontal light streaks flying past ear and cap.", "lighting": "Slow shutter drag with slight pan.", "replicate": "Quick camera twist right after shutter button is pressed.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_14.jpg", "rank": 126}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 9, "total_slides": 14, "title": "Concrete Staircase Solitary Stand", "shot_type": "Desolate Campus Environmental", "score": 87, "tier": "B-Tier", "pose": "Standing alone on empty outdoor concrete steps with metal handrails cutting through woods.", "lighting": "Overcast dusk.", "replicate": "Empty outdoor staircase connecting campus buildings.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_9.jpg", "rank": 127}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 8, "total_slides": 16, "title": "Drunken Dream Shutter Turn", "shot_type": "Wong Kar-wai Night Blur", "score": 87, "tier": "B-Tier", "pose": "Three-quarter turn with face blurring dreamily into glowing streetlights.", "lighting": "Handheld 1/4s exposure without flash.", "replicate": "Spin around slowly at night while someone takes photos with 1/8s shutter.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_8.jpg", "rank": 128}, {"post_id": "DYiqAgFGuPX", "creator": "@imanisnaps", "post_title": "CSUSM 0.5x Ultra-Wide Flash & Star Filter", "group": "effects", "slide_num": 3, "total_slides": 6, "title": "Holding Cap Tassel on Lawn", "shot_type": "Intimate Summer Portrait", "score": 87, "tier": "B-Tier", "pose": "Lying on back looking up through sunglasses, fingers twirling the blue and gold tassel charm.", "lighting": "Direct sunlight catching ring glints and glasses.", "replicate": "Hold cap above face while lying on grass.", "target": false, "img_src": "refs/effect_styles/DYiqAgFGuPX/slide_3.jpg", "rank": 129}, {"post_id": "DdCLakEjrjF", "creator": "@egeberkina (Timoth\u00e9e)", "post_title": "Timoth\u00e9e: Tarmac Executive & Editorial Romance", "group": "ege", "slide_num": 8, "total_slides": 10, "title": "Silk Bedsheets & Lit Cigarette", "shot_type": "Afterparty Bedroom Candid", "score": 87, "tier": "B-Tier", "pose": "Lying back on white silk pillows in white tank top holding lit cigarette with blue light streaks.", "lighting": "Motion-blurred neon blue bedroom ambient light.", "replicate": "Post-ceremony afterparty hotel room candid.", "target": false, "img_src": "refs/egeberkina_poses/DdCLakEjrjF/slide_8.jpg", "rank": 130}, {"post_id": "DYUC-_8ic5c", "creator": "@rio_haidarr", "post_title": "Gotham Noir Bench Strider & Collage Set", "group": "convocation", "slide_num": 6, "total_slides": 10, "title": "Cinematic Three-Bar Triptych", "shot_type": "Editorial Split Panel", "score": 86, "tier": "B-Tier", "pose": "Top: walking along fence. Mid: macro crop of chunky black dress shoes. Bottom: standing against 3D concrete tiles.", "lighting": "High contrast black and white with hard directional sunlight.", "replicate": "Take 3 horizontal photos of shoes, architectural background, and profile, stack them in Photoshop.", "target": false, "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_6.jpg", "rank": 131}, {"post_id": "DclhWPEH3pV", "creator": "@aizu.grad", "post_title": "The Brutalist Monolith (HISTORICAL)", "group": "convocation", "slide_num": 2, "total_slides": 9, "title": "Split Horizontal Letterbox Duo", "shot_type": "Cinematic Letterbox Pair", "score": 86, "tier": "B-Tier", "pose": "Top: looking up at brutalist building roof. Bottom: fixing glasses in golden hour forest light.", "lighting": "Red thin borders framing two 2.39:1 widescreen crops stacked vertically.", "replicate": "Stack two contrasting wide crops with 1px red border lines.", "target": false, "img_src": "refs/convocation_vibe/DclhWPEH3pV/slide_2.jpg", "rank": 132}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 12, "total_slides": 13, "title": "Sibling Streetwear Squad", "shot_type": "Modern Lifestyle Celebration", "score": 86, "tier": "B-Tier", "pose": "Graduate in gown flanked by siblings/friends in sharp summer casual streetwear.", "lighting": "Natural daylight street setting.", "replicate": "Posing with siblings dressed in complementary tones.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_12.jpg", "rank": 133}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 6, "total_slides": 14, "title": "Seated Rock Profile in Forest", "shot_type": "Moody Pacific Northwest Portrait", "score": 86, "tier": "B-Tier", "pose": "Sitting sideways on a mossy boulder looking into distance, stole hanging straight.", "lighting": "Deep muted dark green forest lighting.", "replicate": "Find a secluded leafy campus garden or woods for solitary portraits.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_6.jpg", "rank": 134}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 2, "total_slides": 16, "title": "Macro Eye Prism Stage Flare", "shot_type": "Abstract Macro Optical Art", "score": 86, "tier": "B-Tier", "pose": "Extreme close-up of eye reflecting auditorium ceiling lights with kaleidoscopic lens flare.", "lighting": "Prism held in front of macro lens reflecting stadium lights.", "replicate": "Hold a cheap glass prism or phone screen edge against camera lens reflecting light into eye.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_2.jpg", "rank": 135}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 13, "total_slides": 16, "title": "Neon Magenta Grain Shadow", "shot_type": "Color Gel Abstract", "score": 86, "tier": "B-Tier", "pose": "Crisp dark silhouette of head and shoulders cast against hot-pink / magenta illuminated wall.", "lighting": "Heavy analog grain with magenta gel light.", "replicate": "Point phone flashlight through red/pink plastic bag to cast colored shadow on wall.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_13.jpg", "rank": 136}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 16, "total_slides": 16, "title": "'Chapter Ends' Trophy Flat-Lay", "shot_type": "Sentimental Artifact Flat-Lay", "score": 86, "tier": "B-Tier", "pose": "All bouquets, blue scroll, and mortarboard cap neatly arranged on green turf with subtle 'Chapter Ends' text.", "lighting": "Overhead flat-lay on grass.", "replicate": "Photograph all your graduation items neatly arranged on the grass as the final slide.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_16.jpg", "rank": 137}, {"post_id": "DYUC-_8ic5c", "creator": "@rio_haidarr", "post_title": "Gotham Noir Bench Strider & Collage Set", "group": "convocation", "slide_num": 3, "total_slides": 10, "title": "Minimalist Center Block Seated Monolith", "shot_type": "Polaroid Matte Minimalist", "score": 85, "tier": "B-Tier", "pose": "Seated crouched on a single concrete cube in pitch black courtyard, holding cap between knees.", "lighting": "Hard direct spotlight from front-left. Deep black void around subject, framed with thick white Polaroid border.", "replicate": "Find a lone concrete bench or planter at night on campus. Direct torch/flash from 10ft away.", "target": false, "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_3.jpg", "rank": 138}, {"post_id": "DclhWPEH3pV", "creator": "@aizu.grad", "post_title": "The Brutalist Monolith (HISTORICAL)", "group": "convocation", "slide_num": 3, "total_slides": 9, "title": "Red-Bordered Gallery on Pinstripe Texture", "shot_type": "Multi-Image Overlay Canvas", "score": 85, "tier": "B-Tier", "pose": "Background is your textured pinstripe suit and university medal. 5 mini red-bordered photo tiles float on top.", "lighting": "Complex collage composition showing steps, archways, and portraits.", "replicate": "Take close-up of your suit fabric as canvas background, place small candid crops on top.", "target": false, "img_src": "refs/convocation_vibe/DclhWPEH3pV/slide_3.jpg", "rank": 139}, {"post_id": "DbNqx7-AMQc", "creator": "@__i.kay", "post_title": "European Luxury Street & Colonnade", "group": "convocation", "slide_num": 10, "total_slides": 13, "title": "Glass Modern Facade Trio", "shot_type": "Contemporary Family Portrait", "score": 85, "tier": "B-Tier", "pose": "Center stage with mom and dad against modern glass and limestone building.", "lighting": "Soft reflections in modern glass panels.", "replicate": "Clean full-body shot with both parents on either side.", "target": false, "img_src": "refs/convocation_vibe/DbNqx7-AMQc/slide_10.jpg", "rank": 140}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 4, "total_slides": 15, "title": "Graffiti Pillar Dutch Motion Blur", "shot_type": "Grunge Urban Motion", "score": 85, "tier": "B-Tier", "pose": "Walking rapidly past graffiti-covered steel pillar with motion blur.", "lighting": "Low shutter speed (1/4s) catching camera movement.", "replicate": "Walk past industrial concrete wall while photographer pans camera.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_4.jpg", "rank": 141}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 3, "total_slides": 14, "title": "Mary Jane Heels & White Socks Crop", "shot_type": "Indie Fashion Footwear Macro", "score": 85, "tier": "B-Tier", "pose": "Close-up of crossed ankles in white socks and black platform dress shoes on green grass.", "lighting": "Subtle vintage color grading, crushed shadows.", "replicate": "Detailed footwear crop showing shoes and grass texture.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_3.jpg", "rank": 142}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 15, "total_slides": 16, "title": "Hallway Candid Discussion (B&W)", "shot_type": "Classic 35mm Street Candid", "score": 85, "tier": "B-Tier", "pose": "Two graduates talking intently in hallway corridor, captured naturally from waist height.", "lighting": "Overhead hallway fluorescent strips.", "replicate": "Authentic candid moment celebrating with classmates.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_15.jpg", "rank": 143}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 8, "total_slides": 16, "title": "Turf Seated Scroll Flex Diptych", "shot_type": "High-Angle Turf Candid", "score": 85, "tier": "B-Tier", "pose": "Sitting relaxed on green turf holding blue degree tube like a spyglass / trophy.", "lighting": "Top-down view contrasting black gown against vibrant green turf.", "replicate": "Sit cross-legged on soccer/football turf holding degree tube.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_8.jpg", "rank": 144}, {"post_id": "DYUC-_8ic5c", "creator": "@rio_haidarr", "post_title": "Gotham Noir Bench Strider & Collage Set", "group": "convocation", "slide_num": 7, "total_slides": 10, "title": "Multi-Pose Vertical Diptych", "shot_type": "Storytelling Layout", "score": 84, "tier": "B-Tier", "pose": "Top: running turn with billowing robe. Bottom: lying on grass looking into lens with casual smirk.", "lighting": "Direct flash against grass and night sky.", "replicate": "Contrast high-energy running with relaxed lying down to show two sides of your personality.", "target": false, "img_src": "refs/convocation_vibe/DYUC-_8ic5c/slide_7.jpg", "rank": 145}, {"post_id": "DclhWPEH3pV", "creator": "@aizu.grad", "post_title": "The Brutalist Monolith (HISTORICAL)", "group": "convocation", "slide_num": 8, "total_slides": 9, "title": "Diagonal Corridor Shadow Spread", "shot_type": "Diagonal Composition", "score": 84, "tier": "B-Tier", "pose": "Walking down long empty university corridor with dramatic diagonal wall shadows.", "lighting": "Subdued cinematic lighting, pinstripe suit texture prominent.", "replicate": "Use harsh sun shining through window columns to cast diagonal stripe shadows across hallway.", "target": false, "img_src": "refs/convocation_vibe/DclhWPEH3pV/slide_8.jpg", "rank": 146}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 11, "total_slides": 15, "title": "Pedestrian Bridge Walkway Moody Lane", "shot_type": "Urban Street Pathway", "score": 84, "tier": "B-Tier", "pose": "Walking down fenced walkway with streetlights casting shadow trails.", "lighting": "Direct yellow sodium vapor streetlamp glow in B&W.", "replicate": "Walk along fenced pathway or pedestrian bridge at night.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_11.jpg", "rank": 147}, {"post_id": "DX7c_jSgbop", "creator": "@sonnyofthesea", "post_title": "Wong Kar-wai Shutter Motion & Campus Grunge", "group": "convocation", "slide_num": 13, "total_slides": 14, "title": "Framed Through Leaves Bush Crouch", "shot_type": "Intimate Natural Voyeurism", "score": 84, "tier": "B-Tier", "pose": "Crouching inside dense green bushes with foreground leaves blurring into lens.", "lighting": "Muted dappled sunlight.", "replicate": "Shoot through tree branches or shrubs to frame yourself.", "target": false, "img_src": "refs/convocation_vibe/DX7c_jSgbop/slide_13.jpg", "rank": 148}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 4, "total_slides": 16, "title": "Kaleidoscopic University Medal Fisheye", "shot_type": "Optical Distortion Macro", "score": 84, "tier": "B-Tier", "pose": "University seal medallion photographed through rotating glass filter in monochrome.", "lighting": "High contrast black and white.", "replicate": "Hold magnifying glass or crystal over university honors medal.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_4.jpg", "rank": 149}, {"post_id": "DeJ3zN8Eu8M", "creator": "@sattgramm", "post_title": "Minimalist Graphic Design & Typography Set", "group": "effects", "slide_num": 2, "total_slides": 7, "title": "Black Screen 'god did!' Typography", "shot_type": "Minimalist Text Interlude", "score": 84, "tier": "B-Tier", "pose": "Pure matte black background with clean white lowercase sans-serif text: 'god did!'.", "lighting": "Typography slide acting as a visual breather in the carousel.", "replicate": "Insert a 1-phrase text card between photos to build narrative tension.", "target": false, "img_src": "refs/effect_styles/DeJ3zN8Eu8M/slide_2.jpg", "rank": 150}, {"post_id": "DYiqAgFGuPX", "creator": "@imanisnaps", "post_title": "CSUSM 0.5x Ultra-Wide Flash & Star Filter", "group": "effects", "slide_num": 2, "total_slides": 6, "title": "Lawn Recline Flare Jeans Detail", "shot_type": "Casual Lifestyle Crop", "score": 84, "tier": "B-Tier", "pose": "Lying back on lawn with knees raised, emphasizing vintage flared denim and white dress shirt.", "lighting": "Bright natural sunlight on green grass.", "replicate": "Relaxed pose lying back on lawn.", "target": false, "img_src": "refs/effect_styles/DYiqAgFGuPX/slide_2.jpg", "rank": 151}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 13, "total_slides": 16, "title": "Kneeling on Turf with Flowers", "shot_type": "Turf Ground Candid", "score": 84, "tier": "B-Tier", "pose": "Kneeling on turf with all bouquets laid out in front, looking into camera.", "lighting": "Daylight field.", "replicate": "Kneel behind your gifts and flowers on the lawn.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_13.jpg", "rank": 152}, {"post_id": "DYnM13qnE-q", "creator": "@benskaar", "post_title": "Manhattan Bridge Skyline Bat-Grad", "group": "convocation", "slide_num": 12, "total_slides": 15, "title": "Bridge Masonry & River Reflections", "shot_type": "Environmental Texture", "score": 83, "tier": "B-Tier", "pose": "Architectural bridge tower base with water reflections.", "lighting": "High-contrast architectural texture shot.", "replicate": "Use as carousel divider/mood slide.", "target": false, "img_src": "refs/convocation_vibe/DYnM13qnE-q/slide_12.jpg", "rank": 153}, {"post_id": "DeCX8eZmWhh", "creator": "@dhimasarjuna_", "post_title": "Rear-Curtain Flash Steps & Kinetic Light Set", "group": "effects", "slide_num": 11, "total_slides": 16, "title": "Ghost Face Street Flash", "shot_type": "Raw Disposable Flash", "score": 83, "tier": "B-Tier", "pose": "Slightly out-of-focus face emerging from deep darkness with blinding white flash reflection.", "lighting": "Point-and-shoot direct flash.", "replicate": "Vintage candid party aesthetic.", "target": false, "img_src": "refs/effect_styles/DeCX8eZmWhh/slide_11.jpg", "rank": 154}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 9, "total_slides": 16, "title": "Best Friends Turf Diptych", "shot_type": "Friendship Celebration", "score": 83, "tier": "B-Tier", "pose": "Side-by-side with close friends in robes holding flowers.", "lighting": "Natural outdoor daylight.", "replicate": "Posing with college friends on the turf.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_9.jpg", "rank": 155}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 11, "total_slides": 16, "title": "Squad Shaka Sign & Peace Signs", "shot_type": "Celebratory Squad Poses", "score": 83, "tier": "B-Tier", "pose": "Throwing up hand signs with group of close guy friends.", "lighting": "Daylight field.", "replicate": "Fun informal poses with friends.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_11.jpg", "rank": 156}, {"post_id": "DeJ3zN8Eu8M", "creator": "@sattgramm", "post_title": "Minimalist Graphic Design & Typography Set", "group": "effects", "slide_num": 7, "total_slides": 7, "title": "Heartfelt Tribute & Manga Avatars", "shot_type": "Personal Closing Reflection", "score": 82, "tier": "C-Tier", "pose": "Dark card with heartfelt personal thank-you message and miniature Luffy & Jimbei manga avatars.", "lighting": "Clean editorial layout.", "replicate": "End your carousel with personal reflections and gratitude to friends/family.", "target": false, "img_src": "refs/effect_styles/DeJ3zN8Eu8M/slide_7.jpg", "rank": 157}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 10, "total_slides": 16, "title": "Group Hug Selfie Grid", "shot_type": "Candid Social Memory", "score": 82, "tier": "C-Tier", "pose": "Smiling tight group selfies with friends and bouquet plushies.", "lighting": "Direct phone camera selfies.", "replicate": "Capture joyful close selfies with your core group.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_10.jpg", "rank": 158}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 7, "total_slides": 16, "title": "Sky Looking Field Pose", "shot_type": "Open Sky Stance", "score": 81, "tier": "B-Tier", "pose": "Looking up into blue sky holding bouquets on turf line.", "lighting": "High-key daylight sky.", "replicate": "Looking toward sky on the field.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_7.jpg", "rank": 159}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 12, "total_slides": 16, "title": "Red Carpet Backdrop with Parents", "shot_type": "Official Ceremony Stage Photo", "score": 81, "tier": "C-Tier", "pose": "Standing on red carpet before university banner with mother and father.", "lighting": "Indoor event lighting.", "replicate": "Official university photo wall with parents.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_12.jpg", "rank": 160}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 6, "total_slides": 16, "title": "Turf Wide Landmark", "shot_type": "Campus Wide View", "score": 80, "tier": "C-Tier", "pose": "Centered on turf line with white sports markings and stadium bleachers.", "lighting": "Daylight.", "replicate": "Wide landscape on football field.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_6.jpg", "rank": 161}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 4, "total_slides": 16, "title": "Field Standing Holding Flowers", "shot_type": "Full-Length Field Portrait", "score": 79, "tier": "C-Tier", "pose": "Standing centered on green sports turf with campus buildings in background.", "lighting": "Daylight sports field.", "replicate": "Full-body shot holding bouquets.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_4.jpg", "rank": 162}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 2, "total_slides": 16, "title": "Wholesome Bouquet Smile (Pre-Chaos)", "shot_type": "Standard Wholesome Portrait", "score": 78, "tier": "C-Tier", "pose": "Smiling proudly holding massive floral and plush doll bouquet on campus terrace.", "lighting": "Natural daylight.", "replicate": "The contrast between this wholesome photo and Slide 1 is what makes the post go viral.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_2.jpg", "rank": 163}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 5, "total_slides": 16, "title": "Turf Standing Full View", "shot_type": "Wide Turf Stance", "score": 78, "tier": "C-Tier", "pose": "Standing on turf track with arms loaded with gifts and flowers.", "lighting": "Standard daylight.", "replicate": "Turf photo holding gifts.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_5.jpg", "rank": 164}, {"post_id": "DYwrvKnCXTj", "creator": "@jaymz_369", "post_title": "The Michael Bay Hollywood Explosion Cap Toss", "group": "effects", "slide_num": 3, "total_slides": 16, "title": "Terrace Flower Smile (Variant)", "shot_type": "Standard Celebration Portrait", "score": 77, "tier": "C-Tier", "pose": "Wider crop with degree scroll and flowers.", "lighting": "Overcast daylight.", "replicate": "Classic graduation portrait for family.", "target": false, "img_src": "refs/effect_styles/DYwrvKnCXTj/slide_3.jpg", "rank": 165}];
+
+    let currentSlideList = TOP_12_DATA;
+    let currentIndex = 0;
+
+    // Render Top 12 Cards
+    function renderTop12() {
+      const grid = document.getElementById('top12-grid');
+      grid.innerHTML = TOP_12_DATA.map((item, idx) => `
+        <div class="pose-card">
+          <div class="card-img-wrap" onclick="openLightbox(TOP_12_DATA, ${idx})">
+            <img src="${item.img_src}" loading="lazy" alt="${item.title}">
+            <div class="card-badges">
+              <span class="badge-pill badge-rank">#${item.indian_rank} CAMPUS</span>
+              <span class="badge-pill">${item.badge}</span>
+            </div>
+            <button class="show-photog-btn" onclick="event.stopPropagation(); openPurePhotog(TOP_12_DATA, ${idx})">
+              📸 Show Photog
+            </button>
+          </div>
+          <div class="card-body">
+            <div class="card-title">${item.title}</div>
+            <div class="card-meta">
+              <span class="meta-tag">📍 ${item.campus_location.split(':')[0]}</span>
+              <span class="meta-tag">📷 ${item.creator}</span>
+            </div>
+            <div class="card-spec">
+              <b>⚡ Campus Strategy:</b>
+              ${item.physique_strategy}
+            </div>
+            <div class="card-spec" style="border-color:#38bdf8;">
+              <b style="color:#38bdf8;">🎬 How to Shoot:</b>
+              ${item.action_steps}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Render Ranked Cards
+    function renderRanked(items) {
+      const grid = document.getElementById('ranked-grid');
+      grid.innerHTML = items.map((item, idx) => `
+        <div class="pose-card">
+          <div class="card-img-wrap" onclick="openLightbox(items, ${idx})">
+            <img src="${item.img_src}" loading="lazy" alt="${item.title}">
+            <div class="card-badges">
+              <span class="badge-pill badge-rank">#${item.rank}</span>
+              <span class="badge-pill">SCORE: ${item.score}</span>
+            </div>
+            <button class="show-photog-btn" onclick="event.stopPropagation(); openPurePhotog(items, ${idx})">
+              📸 Show
+            </button>
+          </div>
+          <div class="card-body">
+            <div class="card-title">${item.title}</div>
+            <div class="card-meta">
+              <span class="meta-tag">TIER ${item.tier}</span>
+              <span class="meta-tag">${item.shot_type}</span>
+              <span class="meta-tag">${item.creator}</span>
+            </div>
+            <div class="card-spec">
+              <b>💡 Replicate:</b>
+              ${item.replicate}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Tab Switching
+    function switchTab(tabId, el) {
+      document.querySelectorAll('.tab-section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.nav-item').forEach(b => b.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+      el.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Filter Ranked Cards
+    let filteredList = ALL_SLIDES;
+    function filterRanked(type, el) {
+      document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+      el.classList.add('active');
+
+      if (type === 'ALL') {
+        filteredList = ALL_SLIDES;
+      } else if (type === 'S+') {
+        filteredList = ALL_SLIDES.filter(s => s.score >= 90);
+      } else if (type === 'S') {
+        filteredList = ALL_SLIDES.filter(s => s.score >= 85 && s.score < 90);
+      } else if (type === 'A') {
+        filteredList = ALL_SLIDES.filter(s => s.score >= 80 && s.score < 85);
+      } else if (type === 'Solo') {
+        filteredList = ALL_SLIDES.filter(s => s.shot_type.toLowerCase().includes('solo') || s.shot_type.toLowerCase().includes('portrait'));
+      } else if (type === 'Group') {
+        filteredList = ALL_SLIDES.filter(s => s.shot_type.toLowerCase().includes('group') || s.shot_type.toLowerCase().includes('friends'));
+      }
+      renderRanked(filteredList);
+    }
+
+    // Search filter
+    document.getElementById('ranked-search')?.addEventListener('input', (e) => {
+      const q = e.target.value.toLowerCase();
+      const results = filteredList.filter(s => 
+        s.title.toLowerCase().includes(q) ||
+        s.pose.toLowerCase().includes(q) ||
+        s.lighting.toLowerCase().includes(q) ||
+        s.creator.toLowerCase().includes(q)
+      );
+      renderRanked(results);
+    });
+
+    // Lightbox Controls
+    function openLightbox(list, idx) {
+      currentSlideList = list;
+      currentIndex = idx;
+      updateLightboxContent();
+      document.getElementById('lightbox').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openPurePhotog(list, idx) {
+      openLightbox(list, idx);
+      document.getElementById('lightbox').classList.add('pure-mode');
+    }
+
+    function togglePureMode() {
+      document.getElementById('lightbox').classList.toggle('pure-mode');
+    }
+
+    function closeLightbox() {
+      const lb = document.getElementById('lightbox');
+      lb.classList.remove('active');
+      lb.classList.remove('pure-mode');
+      document.body.style.overflow = '';
+    }
+
+    function updateLightboxContent() {
+      const item = currentSlideList[currentIndex];
+      if (!item) return;
+      document.getElementById('lb-img').src = item.img_src;
+      document.getElementById('lb-title').innerText = item.title || 'Pose Reference';
+      
+      const inst = item.action_steps ? 
+        `<b>Action Steps:</b> ${item.action_steps}<br><br><b>Camera:</b> ${item.camera_lighting}` :
+        `<b>Replicate:</b> ${item.replicate}<br><br><b>Pose:</b> ${item.pose}`;
+      document.getElementById('lb-inst').innerHTML = inst;
+    }
+
+    function nextSlide() {
+      if (currentIndex < currentSlideList.length - 1) {
+        currentIndex++;
+        updateLightboxContent();
+      }
+    }
+
+    function prevSlide() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        updateLightboxContent();
+      }
+    }
+
+    // Swipe support for Lightbox
+    let touchStartX = 0;
+    let touchEndX = 0;
+    const lbBody = document.getElementById('lb-body');
+
+    lbBody.addEventListener('touchstart', e => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, false);
+
+    lbBody.addEventListener('touchend', e => {
+      touchEndX = e.changedTouches[0].screenX;
+      handleSwipe();
+    }, false);
+
+    function handleSwipe() {
+      if (touchEndX < touchStartX - 50) nextSlide();
+      if (touchEndX > touchStartX + 50) prevSlide();
+    }
+
+    // Keyboard navigation
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+
+    // Register Service Worker for offline capability
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(err => console.log('SW registration failed:', err));
+      });
+    }
+
+    // Init
+    renderTop12();
+    renderRanked(ALL_SLIDES);
+  </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "AURA 2026 - Convocation Master Guide",
+  "short_name": "Aura2026",
+  "description": "Indian Campus Feasible Convocation Poses & Kanye 2005 Reel Studio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07080b",
+  "theme_color": "#090a0f",
+  "icons": [
+    {
+      "src": "refs/egeberkina/DclhWPEH3pV/slide_1.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
